@@ -12,8 +12,10 @@ const services = [
 
 const company = [
   { href: '/about', label: 'About Us' },
+  { href: '/industries', label: 'Industries' },
   { href: '/careers', label: 'Careers' },
   { href: '/blog', label: 'News & Insights' },
+  { href: '/faq', label: 'FAQ' },
   { href: '/contact', label: 'Contact' },
 ]
 

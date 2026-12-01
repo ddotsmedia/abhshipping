@@ -1,6 +1,10 @@
 import type { Metadata, Viewport } from 'next'
 import { Inter, Syne } from 'next/font/google'
 import { TRPCProvider } from './providers'
+import { AnnouncementBar } from '@/components/ui/AnnouncementBar'
+import { WhatsAppButton } from '@/components/ui/WhatsAppButton'
+import { CookieBanner } from '@/components/ui/CookieBanner'
+import { BackToTop } from '@/components/ui/BackToTop'
 import './globals.css'
 
 const inter = Inter({
@@ -59,7 +63,11 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="en" className={`${inter.variable} ${syne.variable}`}>
       <body>
+        <AnnouncementBar />
         <TRPCProvider>{children}</TRPCProvider>
+        <WhatsAppButton />
+        <BackToTop />
+        <CookieBanner />
       </body>
     </html>
   )

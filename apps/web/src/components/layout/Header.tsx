@@ -7,7 +7,8 @@ import { cn } from '@/lib/utils'
 
 const navLinks = [
   { href: '/services', label: 'Services' },
-  { href: '/tracking', label: 'Track Shipment' },
+  { href: '/industries', label: 'Industries' },
+  { href: '/tracking', label: 'Track' },
   { href: '/about', label: 'About' },
   { href: '/contact', label: 'Contact' },
 ]

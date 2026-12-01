@@ -6,6 +6,7 @@ import { ServicesSection } from '@/components/sections/ServicesSection'
 import { IndustriesSection } from '@/components/sections/IndustriesSection'
 import { WhyUsSection } from '@/components/sections/WhyUsSection'
 import { CtaSection } from '@/components/sections/CtaSection'
+import { NewsletterSection } from '@/components/sections/NewsletterSection'
 
 export default function HomePage() {
   return (
@@ -17,6 +18,7 @@ export default function HomePage() {
         <ServicesSection />
         <IndustriesSection />
         <WhyUsSection />
+        <NewsletterSection />
         <CtaSection />
       </main>
       <Footer />
