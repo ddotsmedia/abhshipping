@@ -20,11 +20,11 @@ export function WhatsAppButton() {
   return (
     <div className={cn('fixed bottom-6 right-6 z-50 flex flex-col items-end gap-2 transition-all duration-500', visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-4')}>
       {tooltip && (
-        <div className="bg-[#1c2230] text-[#f0f2f5] text-xs font-semibold px-4 py-2 rounded-xl border border-[#2a3347] shadow-xl whitespace-nowrap animate-in fade-in slide-in-from-right-2">
+        <div className="bg-[#f5f5f7] text-[#1a1a1a] text-xs font-semibold px-4 py-2 rounded-xl border border-[#e0e0e6] shadow-xl whitespace-nowrap animate-in fade-in slide-in-from-right-2">
           Chat with us on WhatsApp 👋
           <button
             onClick={() => setTooltip(false)}
-            className="ml-2 text-[#8892a4] hover:text-[#f0f2f5]"
+            className="ml-2 text-[#555555] hover:text-[#1a1a1a]"
             aria-label="Dismiss"
           >×</button>
         </div>

@@ -23,43 +23,43 @@ const company = [
 
 export function Footer() {
   return (
-    <footer className="bg-[#1c2230] border-t border-[#2a3347]">
+    <footer className="bg-[#1a0a2e] border-t border-purple-900">
       <div className="max-w-7xl mx-auto px-6 lg:px-8 py-16">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10">
           {/* Brand */}
           <div className="lg:col-span-1">
             <Link href="/" className="flex items-center gap-2.5 mb-4">
-              <div className="w-8 h-8 rounded-lg bg-[#e8c84a] flex items-center justify-center">
-                <Ship className="w-4 h-4 text-[#0a0c10]" strokeWidth={2.5} />
+              <div className="w-8 h-8 rounded-lg bg-[#7ec322] flex items-center justify-center">
+                <Ship className="w-4 h-4 text-[#ffffff]" strokeWidth={2.5} />
               </div>
-              <span className="font-display font-bold text-xl text-[#f0f2f5]">
-                ABH <span className="text-[#e8c84a]">Shipping</span>
+              <span className="font-display font-bold text-xl text-white">
+                ABH <span className="text-[#6b2d8b]">Shipping</span>
               </span>
             </Link>
-            <p className="text-sm text-[#8892a4] leading-relaxed mb-5 italic">
+            <p className="text-sm text-purple-200 leading-relaxed mb-5 italic">
               Smart logistics, Seamless delivery.
             </p>
 
             {/* UAE Office */}
             <div className="mb-5">
-              <p className="text-xs font-bold text-[#e8c84a] uppercase tracking-wider mb-2">
+              <p className="text-xs font-bold text-[#6b2d8b] uppercase tracking-wider mb-2">
                 UAE Office
               </p>
               <div className="space-y-2">
-                <div className="flex items-start gap-2 text-sm text-[#8892a4]">
+                <div className="flex items-start gap-2 text-sm text-purple-200">
                   <MapPin className="w-4 h-4 shrink-0 mt-0.5" />
                   <span>2F, Five Star Warehouses, Jebel Ali Industrial Area-1, Dubai, UAE</span>
                 </div>
                 <a
                   href="tel:+971529818073"
-                  className="flex items-center gap-2 text-sm text-[#8892a4] hover:text-[#e8c84a] transition-colors"
+                  className="flex items-center gap-2 text-sm text-purple-200 hover:text-[#7ec322] transition-colors"
                 >
                   <Phone className="w-4 h-4 shrink-0" />
                   +971 52 981 8073
                 </a>
                 <a
                   href="tel:+97142736422"
-                  className="flex items-center gap-2 text-sm text-[#8892a4] hover:text-[#e8c84a] transition-colors"
+                  className="flex items-center gap-2 text-sm text-purple-200 hover:text-[#7ec322] transition-colors"
                 >
                   <Phone className="w-4 h-4 shrink-0" />
                   +971 4 273 6422
@@ -69,11 +69,11 @@ export function Footer() {
 
             {/* India Office */}
             <div className="mb-5">
-              <p className="text-xs font-bold text-[#e8c84a] uppercase tracking-wider mb-2">
+              <p className="text-xs font-bold text-[#6b2d8b] uppercase tracking-wider mb-2">
                 India Office
               </p>
               <div className="space-y-2">
-                <div className="flex items-start gap-2 text-sm text-[#8892a4]">
+                <div className="flex items-start gap-2 text-sm text-purple-200">
                   <MapPin className="w-4 h-4 shrink-0 mt-0.5" />
                   <span>
                     ABH Business Center, HIM Building, Kappur, Near Koonamoochi, Thrithala Circle,
@@ -82,14 +82,14 @@ export function Footer() {
                 </div>
                 <a
                   href="tel:+917356323289"
-                  className="flex items-center gap-2 text-sm text-[#8892a4] hover:text-[#e8c84a] transition-colors"
+                  className="flex items-center gap-2 text-sm text-purple-200 hover:text-[#7ec322] transition-colors"
                 >
                   <Phone className="w-4 h-4 shrink-0" />
                   +91 73563 23289
                 </a>
                 <a
                   href="tel:+914662080161"
-                  className="flex items-center gap-2 text-sm text-[#8892a4] hover:text-[#e8c84a] transition-colors"
+                  className="flex items-center gap-2 text-sm text-purple-200 hover:text-[#7ec322] transition-colors"
                 >
                   <Phone className="w-4 h-4 shrink-0" />
                   +91 466 208 0161
@@ -99,7 +99,7 @@ export function Footer() {
 
             <a
               href="mailto:info@abhshipping.com"
-              className="flex items-center gap-2 text-sm text-[#8892a4] hover:text-[#e8c84a] transition-colors"
+              className="flex items-center gap-2 text-sm text-purple-200 hover:text-[#7ec322] transition-colors"
             >
               <Mail className="w-4 h-4 shrink-0" />
               info@abhshipping.com
@@ -108,13 +108,13 @@ export function Footer() {
 
           {/* Services */}
           <div>
-            <h3 className="font-display font-semibold text-[#f0f2f5] mb-4">Services</h3>
+            <h3 className="font-display font-semibold text-white mb-4">Services</h3>
             <ul className="space-y-2.5">
               {services.map((item) => (
                 <li key={item.href}>
                   <Link
                     href={item.href}
-                    className="text-sm text-[#8892a4] hover:text-[#e8c84a] transition-colors"
+                    className="text-sm text-purple-200 hover:text-[#7ec322] transition-colors"
                   >
                     {item.label}
                   </Link>
@@ -125,13 +125,13 @@ export function Footer() {
 
           {/* Company */}
           <div>
-            <h3 className="font-display font-semibold text-[#f0f2f5] mb-4">Company</h3>
+            <h3 className="font-display font-semibold text-white mb-4">Company</h3>
             <ul className="space-y-2.5">
               {company.map((item) => (
                 <li key={item.href}>
                   <Link
                     href={item.href}
-                    className="text-sm text-[#8892a4] hover:text-[#e8c84a] transition-colors"
+                    className="text-sm text-purple-200 hover:text-[#7ec322] transition-colors"
                   >
                     {item.label}
                   </Link>
@@ -142,12 +142,12 @@ export function Footer() {
 
           {/* Quick links */}
           <div>
-            <h3 className="font-display font-semibold text-[#f0f2f5] mb-4">Quick Links</h3>
+            <h3 className="font-display font-semibold text-white mb-4">Quick Links</h3>
             <ul className="space-y-2.5">
               <li>
                 <Link
                   href="/tracking"
-                  className="text-sm text-[#8892a4] hover:text-[#e8c84a] transition-colors"
+                  className="text-sm text-purple-200 hover:text-[#7ec322] transition-colors"
                 >
                   Track Shipment
                 </Link>
@@ -155,7 +155,7 @@ export function Footer() {
               <li>
                 <Link
                   href="/quote"
-                  className="text-sm text-[#8892a4] hover:text-[#e8c84a] transition-colors"
+                  className="text-sm text-purple-200 hover:text-[#7ec322] transition-colors"
                 >
                   Get a Quote
                 </Link>
@@ -163,7 +163,7 @@ export function Footer() {
               <li>
                 <Link
                   href="/faq"
-                  className="text-sm text-[#8892a4] hover:text-[#e8c84a] transition-colors"
+                  className="text-sm text-purple-200 hover:text-[#7ec322] transition-colors"
                 >
                   FAQ
                 </Link>
@@ -171,7 +171,7 @@ export function Footer() {
               <li>
                 <Link
                   href="/privacy"
-                  className="text-sm text-[#8892a4] hover:text-[#e8c84a] transition-colors"
+                  className="text-sm text-purple-200 hover:text-[#7ec322] transition-colors"
                 >
                   Privacy Policy
                 </Link>
@@ -179,7 +179,7 @@ export function Footer() {
               <li>
                 <Link
                   href="/terms"
-                  className="text-sm text-[#8892a4] hover:text-[#e8c84a] transition-colors"
+                  className="text-sm text-purple-200 hover:text-[#7ec322] transition-colors"
                 >
                   Terms of Service
                 </Link>
@@ -188,11 +188,11 @@ export function Footer() {
           </div>
         </div>
 
-        <div className="mt-12 pt-8 border-t border-[#2a3347] flex flex-col sm:flex-row items-center justify-between gap-4">
-          <p className="text-sm text-[#8892a4]">
+        <div className="mt-12 pt-8 border-t border-purple-800 flex flex-col sm:flex-row items-center justify-between gap-4">
+          <p className="text-sm text-purple-200">
             © {new Date().getFullYear()} ABH International Shipping LLC. All rights reserved.
           </p>
-          <p className="text-xs text-[#8892a4]">Licensed by UAE Ministry of Economy</p>
+          <p className="text-xs text-purple-200">Licensed by UAE Ministry of Economy</p>
         </div>
       </div>
     </footer>

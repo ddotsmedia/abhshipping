@@ -95,16 +95,16 @@ const faqs = [
 function FaqItem({ q, a }: { q: string; a: string }) {
   const [open, setOpen] = useState(false)
   return (
-    <div className="border border-[#2a3347] rounded-xl overflow-hidden">
+    <div className="border border-[#e0e0e6] rounded-xl overflow-hidden">
       <button
         onClick={() => setOpen(!open)}
-        className="w-full text-left px-6 py-5 flex items-start justify-between gap-4 hover:bg-[#1c2230]/50 transition-colors"
+        className="w-full text-left px-6 py-5 flex items-start justify-between gap-4 hover:bg-[#f5f5f7]/50 transition-colors"
       >
-        <span className="font-semibold text-[#f0f2f5] text-sm leading-relaxed">{q}</span>
-        <ChevronDown className={cn('w-5 h-5 text-[#8892a4] shrink-0 mt-0.5 transition-transform', open && 'rotate-180')} />
+        <span className="font-semibold text-[#1a1a1a] text-sm leading-relaxed">{q}</span>
+        <ChevronDown className={cn('w-5 h-5 text-[#555555] shrink-0 mt-0.5 transition-transform', open && 'rotate-180')} />
       </button>
       {open && (
-        <div className="px-6 pb-6 text-sm text-[#8892a4] leading-relaxed border-t border-[#2a3347] pt-4">
+        <div className="px-6 pb-6 text-sm text-[#555555] leading-relaxed border-t border-[#e0e0e6] pt-4">
           {a}
         </div>
       )}
@@ -117,23 +117,23 @@ export default function FaqPage() {
     <>
       <Header />
       <main className="pt-24">
-        <section className="bg-[#0a0c10] py-20 px-6 lg:px-8">
+        <section className="bg-[#ffffff] py-20 px-6 lg:px-8">
           <div className="max-w-7xl mx-auto">
-            <p className="text-[#e8c84a] font-semibold text-sm uppercase tracking-widest mb-4">FAQ</p>
-            <h1 className="font-display font-black text-4xl lg:text-5xl text-[#f0f2f5] mb-6 max-w-2xl">
+            <p className="text-[#6b2d8b] font-semibold text-sm uppercase tracking-widest mb-4">FAQ</p>
+            <h1 className="font-display font-black text-4xl lg:text-5xl text-[#1a1a1a] mb-6 max-w-2xl">
               Frequently Asked Questions
             </h1>
-            <p className="text-[#8892a4] text-lg max-w-xl leading-relaxed">
+            <p className="text-[#555555] text-lg max-w-xl leading-relaxed">
               Everything you need to know about shipping, customs, and logistics with ABH.
             </p>
           </div>
         </section>
 
-        <section className="py-16 px-6 lg:px-8 bg-[#0a0c10]">
+        <section className="py-16 px-6 lg:px-8 bg-[#ffffff]">
           <div className="max-w-4xl mx-auto space-y-12">
             {faqs.map((section) => (
               <div key={section.category}>
-                <h2 className="font-display font-bold text-lg text-[#e8c84a] mb-5 uppercase tracking-widest text-sm">
+                <h2 className="font-display font-bold text-lg text-[#6b2d8b] mb-5 uppercase tracking-widest text-sm">
                   {section.category}
                 </h2>
                 <div className="space-y-3">
@@ -144,12 +144,12 @@ export default function FaqPage() {
               </div>
             ))}
 
-            <div className="p-8 rounded-2xl bg-[#1c2230] border border-[#2a3347] text-center">
-              <h3 className="font-display font-bold text-xl text-[#f0f2f5] mb-3">Still have questions?</h3>
-              <p className="text-[#8892a4] mb-6">Our team is available 24/7 to assist with any logistics enquiry.</p>
+            <div className="p-8 rounded-2xl bg-[#f5f5f7] border border-[#e0e0e6] text-center">
+              <h3 className="font-display font-bold text-xl text-[#1a1a1a] mb-3">Still have questions?</h3>
+              <p className="text-[#555555] mb-6">Our team is available 24/7 to assist with any logistics enquiry.</p>
               <Link
                 href="/contact"
-                className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-[#e8c84a] text-[#0a0c10] font-semibold text-sm hover:bg-[#f0d46a] transition-colors"
+                className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-[#7ec322] text-[#ffffff] font-semibold text-sm hover:bg-[#8ed132] transition-colors"
               >
                 Contact Us
               </Link>

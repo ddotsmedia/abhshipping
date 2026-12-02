@@ -80,17 +80,17 @@ export function ServicesSection() {
   const active = tabs.find((t) => t.id === activeTab)!
 
   return (
-    <section className="py-24 bg-[#0a0c10]">
+    <section className="py-24 bg-[#ffffff]">
       <div className="max-w-7xl mx-auto px-6 lg:px-8">
         {/* Header */}
         <div className="text-center mb-14">
-          <p className="text-sm font-semibold text-[#e8c84a] uppercase tracking-widest mb-3">
+          <p className="text-sm font-semibold text-[#6b2d8b] uppercase tracking-widest mb-3">
             What We Do
           </p>
-          <h2 className="font-display text-4xl lg:text-5xl font-extrabold text-[#f0f2f5]">
+          <h2 className="font-display text-4xl lg:text-5xl font-extrabold text-[#1a1a1a]">
             One partner. Every way forward.
           </h2>
-          <p className="mt-4 text-[#8892a4] max-w-xl mx-auto">
+          <p className="mt-4 text-[#555555] max-w-xl mx-auto">
             From a single pallet to complex supply chains, we have the network and expertise to
             move it.
           </p>
@@ -107,8 +107,8 @@ export function ServicesSection() {
                 className={cn(
                   'flex items-center gap-2 px-5 py-2.5 rounded-full text-sm font-semibold transition-all duration-200',
                   activeTab === tab.id
-                    ? 'bg-[#e8c84a] text-[#0a0c10]'
-                    : 'bg-[#1c2230] border border-[#2a3347] text-[#8892a4] hover:border-[#e8c84a] hover:text-[#f0f2f5]',
+                    ? 'bg-[#6b2d8b] text-white'
+                    : 'bg-white border border-[#e0e0e6] text-gray-600 hover:border-[#6b2d8b] hover:text-[#6b2d8b]',
                 )}
               >
                 <Icon className="w-4 h-4" />
@@ -119,24 +119,24 @@ export function ServicesSection() {
         </div>
 
         {/* Tab content */}
-        <div className="rounded-2xl bg-[#1c2230] border border-[#2a3347] p-8 lg:p-12">
+        <div className="rounded-2xl bg-[#f5f5f7] border border-[#e0e0e6] p-8 lg:p-12">
           <div className="grid lg:grid-cols-2 gap-10 items-center">
             <div>
-              <h3 className="font-display text-3xl font-extrabold text-[#f0f2f5] mb-4">
+              <h3 className="font-display text-3xl font-extrabold text-[#1a1a1a] mb-4">
                 {active.headline}
               </h3>
-              <p className="text-[#8892a4] leading-relaxed mb-8">{active.description}</p>
+              <p className="text-[#555555] leading-relaxed mb-8">{active.description}</p>
               <ul className="space-y-3 mb-10">
                 {active.points.map((point) => (
                   <li key={point} className="flex items-start gap-3">
-                    <span className="mt-1.5 w-1.5 h-1.5 rounded-full bg-[#e8c84a] shrink-0" />
-                    <span className="text-[#f0f2f5] text-sm">{point}</span>
+                    <span className="mt-1.5 w-1.5 h-1.5 rounded-full bg-[#7ec322] shrink-0" />
+                    <span className="text-[#1a1a1a] text-sm">{point}</span>
                   </li>
                 ))}
               </ul>
               <Link
                 href={active.href}
-                className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-[#e8c84a] text-[#0a0c10] font-semibold text-sm hover:bg-[#f0d46a] transition-colors"
+                className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-[#7ec322] text-[#ffffff] font-semibold text-sm hover:bg-[#8ed132] transition-colors"
               >
                 Learn more
                 <ArrowRight className="w-4 h-4" />
@@ -147,8 +147,8 @@ export function ServicesSection() {
               {(() => {
                 const Icon = active.icon
                 return (
-                  <div className="w-48 h-48 rounded-full bg-[#252d3d] border border-[#2a3347] flex items-center justify-center">
-                    <Icon className="w-24 h-24 text-[#e8c84a] opacity-30" strokeWidth={1} />
+                  <div className="w-48 h-48 rounded-full bg-[#ebebef] border border-[#e0e0e6] flex items-center justify-center">
+                    <Icon className="w-24 h-24 text-[#6b2d8b] opacity-30" strokeWidth={1} />
                   </div>
                 )
               })()}
@@ -162,7 +162,7 @@ export function ServicesSection() {
             <Link
               key={s.href}
               href={s.href}
-              className="inline-flex items-center gap-1.5 px-5 py-2.5 rounded-full border border-[#2a3347] bg-[#1c2230] text-sm text-[#8892a4] hover:border-[#e8c84a] hover:text-[#e8c84a] transition-colors"
+              className="inline-flex items-center gap-1.5 px-5 py-2.5 rounded-full border border-[#e0e0e6] bg-[#f5f5f7] text-sm text-[#555555] hover:border-[#6b2d8b] hover:text-[#6b2d8b] transition-colors"
             >
               {s.label}
               <ArrowRight className="w-3.5 h-3.5" />

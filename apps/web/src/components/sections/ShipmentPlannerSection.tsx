@@ -73,16 +73,16 @@ export function ShipmentPlannerSection() {
   }
 
   return (
-    <section className="py-24 bg-[#0a0c10]">
+    <section className="py-24 bg-[#ffffff]">
       <div className="max-w-4xl mx-auto px-6 lg:px-8">
         <div className="text-center mb-12">
-          <p className="text-sm font-semibold text-[#e8c84a] uppercase tracking-widest mb-3">
+          <p className="text-sm font-semibold text-[#6b2d8b] uppercase tracking-widest mb-3">
             Get Started
           </p>
-          <h2 className="font-display text-4xl lg:text-5xl font-extrabold text-[#f0f2f5]">
+          <h2 className="font-display text-4xl lg:text-5xl font-extrabold text-[#1a1a1a]">
             Let's plan your next move.
           </h2>
-          <p className="mt-4 text-[#8892a4] max-w-lg mx-auto">
+          <p className="mt-4 text-[#555555] max-w-lg mx-auto">
             Answer three quick questions and we'll connect you with the right logistics solution.
           </p>
         </div>
@@ -96,10 +96,10 @@ export function ShipmentPlannerSection() {
                 className={cn(
                   'w-9 h-9 rounded-full flex items-center justify-center text-sm font-bold transition-all',
                   step === s
-                    ? 'bg-[#e8c84a] text-[#0a0c10]'
+                    ? 'bg-[#7ec322] text-[#ffffff]'
                     : step > s
-                      ? 'bg-[#e8c84a]/30 text-[#e8c84a] cursor-pointer'
-                      : 'bg-[#1c2230] border border-[#2a3347] text-[#8892a4]',
+                      ? 'bg-[#7ec322]/30 text-[#6b2d8b] cursor-pointer'
+                      : 'bg-[#f5f5f7] border border-[#e0e0e6] text-[#555555]',
                 )}
               >
                 {s}
@@ -108,7 +108,7 @@ export function ShipmentPlannerSection() {
                 <div
                   className={cn(
                     'w-16 h-0.5 rounded transition-all',
-                    step > s ? 'bg-[#e8c84a]/50' : 'bg-[#2a3347]',
+                    step > s ? 'bg-[#7ec322]/50' : 'bg-[#e0e0e6]',
                   )}
                 />
               )}
@@ -116,14 +116,14 @@ export function ShipmentPlannerSection() {
           ))}
         </div>
 
-        <div className="rounded-2xl bg-[#1c2230] border border-[#2a3347] p-8 lg:p-12">
+        <div className="rounded-2xl bg-[#f5f5f7] border border-[#e0e0e6] p-8 lg:p-12">
           {/* Step 1 */}
           {step === 1 && (
             <div>
-              <h3 className="font-display text-2xl font-bold text-[#f0f2f5] mb-2">
+              <h3 className="font-display text-2xl font-bold text-[#1a1a1a] mb-2">
                 What are you moving?
               </h3>
-              <p className="text-[#8892a4] text-sm mb-8">Select the type that best fits your shipment.</p>
+              <p className="text-[#555555] text-sm mb-8">Select the type that best fits your shipment.</p>
               <div className="grid sm:grid-cols-3 gap-4">
                 {cargoTypes.map((ct) => {
                   const Icon = ct.icon
@@ -137,13 +137,13 @@ export function ShipmentPlannerSection() {
                       className={cn(
                         'p-5 rounded-xl border text-left transition-all duration-200 hover:-translate-y-0.5',
                         cargo === ct.id
-                          ? 'border-[#e8c84a] bg-[#e8c84a]/5'
-                          : 'border-[#2a3347] hover:border-[#e8c84a]/50',
+                          ? 'border-[#6b2d8b] bg-[#7ec322]/5'
+                          : 'border-[#e0e0e6] hover:border-[#6b2d8b]/50',
                       )}
                     >
-                      <Icon className="w-6 h-6 text-[#e8c84a] mb-3" />
-                      <p className="font-semibold text-[#f0f2f5] text-sm mb-1">{ct.label}</p>
-                      <p className="text-xs text-[#8892a4]">{ct.desc}</p>
+                      <Icon className="w-6 h-6 text-[#6b2d8b] mb-3" />
+                      <p className="font-semibold text-[#1a1a1a] text-sm mb-1">{ct.label}</p>
+                      <p className="text-xs text-[#555555]">{ct.desc}</p>
                     </button>
                   )
                 })}
@@ -154,10 +154,10 @@ export function ShipmentPlannerSection() {
           {/* Step 2 */}
           {step === 2 && (
             <div>
-              <h3 className="font-display text-2xl font-bold text-[#f0f2f5] mb-2">
+              <h3 className="font-display text-2xl font-bold text-[#1a1a1a] mb-2">
                 What matters most?
               </h3>
-              <p className="text-[#8892a4] text-sm mb-8">Help us understand your priorities.</p>
+              <p className="text-[#555555] text-sm mb-8">Help us understand your priorities.</p>
               <div className="grid sm:grid-cols-3 gap-4 mb-8">
                 {priorities.map((p) => (
                   <button
@@ -169,12 +169,12 @@ export function ShipmentPlannerSection() {
                     className={cn(
                       'p-5 rounded-xl border text-left transition-all duration-200 hover:-translate-y-0.5',
                       priority === p.id
-                        ? 'border-[#e8c84a] bg-[#e8c84a]/5'
-                        : 'border-[#2a3347] hover:border-[#e8c84a]/50',
+                        ? 'border-[#6b2d8b] bg-[#7ec322]/5'
+                        : 'border-[#e0e0e6] hover:border-[#6b2d8b]/50',
                     )}
                   >
-                    <p className="font-semibold text-[#f0f2f5] text-sm mb-1">{p.label}</p>
-                    <p className="text-xs text-[#8892a4]">{p.desc}</p>
+                    <p className="font-semibold text-[#1a1a1a] text-sm mb-1">{p.label}</p>
+                    <p className="text-xs text-[#555555]">{p.desc}</p>
                   </button>
                 ))}
               </div>
@@ -184,13 +184,13 @@ export function ShipmentPlannerSection() {
           {/* Step 3 */}
           {step === 3 && (
             <div>
-              <h3 className="font-display text-2xl font-bold text-[#f0f2f5] mb-2">
+              <h3 className="font-display text-2xl font-bold text-[#1a1a1a] mb-2">
                 Where is it going?
               </h3>
-              <p className="text-[#8892a4] text-sm mb-8">Enter the origin and destination.</p>
+              <p className="text-[#555555] text-sm mb-8">Enter the origin and destination.</p>
               <div className="grid sm:grid-cols-2 gap-4 mb-8">
                 <div>
-                  <label className="block text-xs font-semibold text-[#8892a4] uppercase tracking-wider mb-2">
+                  <label className="block text-xs font-semibold text-[#555555] uppercase tracking-wider mb-2">
                     Origin (City / Country)
                   </label>
                   <input
@@ -198,11 +198,11 @@ export function ShipmentPlannerSection() {
                     value={origin}
                     onChange={(e) => setOrigin(e.target.value)}
                     placeholder="e.g. Dubai, UAE"
-                    className="w-full px-4 py-3 rounded-xl bg-[#252d3d] border border-[#2a3347] text-[#f0f2f5] placeholder:text-[#8892a4] focus:outline-none focus:border-[#e8c84a] text-sm transition-colors"
+                    className="w-full px-4 py-3 rounded-xl bg-[#ebebef] border border-[#e0e0e6] text-[#1a1a1a] placeholder:text-[#555555] focus:outline-none focus:border-[#6b2d8b] text-sm transition-colors"
                   />
                 </div>
                 <div>
-                  <label className="block text-xs font-semibold text-[#8892a4] uppercase tracking-wider mb-2">
+                  <label className="block text-xs font-semibold text-[#555555] uppercase tracking-wider mb-2">
                     Destination (City / Country)
                   </label>
                   <input
@@ -210,7 +210,7 @@ export function ShipmentPlannerSection() {
                     value={destination}
                     onChange={(e) => setDestination(e.target.value)}
                     placeholder="e.g. London, UK"
-                    className="w-full px-4 py-3 rounded-xl bg-[#252d3d] border border-[#2a3347] text-[#f0f2f5] placeholder:text-[#8892a4] focus:outline-none focus:border-[#e8c84a] text-sm transition-colors"
+                    className="w-full px-4 py-3 rounded-xl bg-[#ebebef] border border-[#e0e0e6] text-[#1a1a1a] placeholder:text-[#555555] focus:outline-none focus:border-[#6b2d8b] text-sm transition-colors"
                   />
                 </div>
               </div>
@@ -228,7 +228,7 @@ export function ShipmentPlannerSection() {
                 <button
                   onClick={handleEmail}
                   disabled={!origin.trim() || !destination.trim()}
-                  className="flex-1 flex items-center justify-center gap-2.5 py-3.5 rounded-xl border border-[#2a3347] text-[#f0f2f5] font-semibold text-sm hover:border-[#e8c84a] hover:text-[#e8c84a] transition-colors disabled:opacity-40 disabled:cursor-not-allowed"
+                  className="flex-1 flex items-center justify-center gap-2.5 py-3.5 rounded-xl border border-[#e0e0e6] text-[#1a1a1a] font-semibold text-sm hover:border-[#6b2d8b] hover:text-[#6b2d8b] transition-colors disabled:opacity-40 disabled:cursor-not-allowed"
                 >
                   <Mail className="w-5 h-5" />
                   Send by Email
@@ -243,7 +243,7 @@ export function ShipmentPlannerSection() {
           <div className="mt-4 text-center">
             <button
               onClick={() => setStep((s) => (s - 1) as Step)}
-              className="text-sm text-[#8892a4] hover:text-[#f0f2f5] transition-colors"
+              className="text-sm text-[#555555] hover:text-[#1a1a1a] transition-colors"
             >
               ← Back
             </button>

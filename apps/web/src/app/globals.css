@@ -1,25 +1,30 @@
 @import "tailwindcss";
 
 @theme {
-  /* Brand palette */
-  --color-bg: #0a0c10;
-  --color-surface: #1c2230;
-  --color-surface-2: #252d3d;
-  --color-accent: #e8c84a;
-  --color-accent-hover: #f0d46a;
-  --color-fg: #f0f2f5;
-  --color-fg-muted: #8892a4;
-  --color-border: #2a3347;
-  --color-green: #3ddc84;
-  --color-red: #ff5c5c;
+  /* ABH Brand palette — purple + green on white */
+  --color-bg: #ffffff;
+  --color-surface: #f8f8fb;
+  --color-surface-2: #f0f0f5;
+  --color-purple: #6b2d8b;
+  --color-purple-dark: #551f70;
+  --color-purple-light: #8b4dab;
+  --color-green: #7ec322;
+  --color-green-dark: #6aaa1a;
+  --color-green-light: #96d93a;
+  --color-accent: #7ec322;
+  --color-accent-hover: #6aaa1a;
+  --color-fg: #1a1a2e;
+  --color-fg-muted: #666680;
+  --color-border: #e2e2ea;
+  --color-red: #e53e3e;
 
   /* Typography */
   --font-display: 'Syne', sans-serif;
   --font-body: 'Inter', sans-serif;
 
   /* Shadows */
-  --shadow-glow: 0 0 40px 0 rgba(232, 200, 74, 0.15);
-  --shadow-card: 0 4px 24px 0 rgba(0, 0, 0, 0.4);
+  --shadow-glow: 0 0 40px 0 rgba(107, 45, 139, 0.12);
+  --shadow-card: 0 4px 24px 0 rgba(0, 0, 0, 0.08);
 }
 
 @layer base {
@@ -29,7 +34,7 @@
 
   html {
     scroll-behavior: smooth;
-    color-scheme: dark;
+    color-scheme: light;
   }
 
   body {

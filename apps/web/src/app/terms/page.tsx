@@ -12,16 +12,16 @@ export default function TermsPage() {
     <>
       <Header />
       <main className="pt-24">
-        <section className="bg-[#0a0c10] py-20 px-6 lg:px-8">
+        <section className="bg-[#ffffff] py-20 px-6 lg:px-8">
           <div className="max-w-3xl mx-auto">
-            <p className="text-[#e8c84a] text-sm font-semibold uppercase tracking-widest mb-4">Legal</p>
-            <h1 className="font-display font-black text-4xl text-[#f0f2f5] mb-4">Terms of Service</h1>
-            <p className="text-[#8892a4]">Last updated: 1 November 2024</p>
+            <p className="text-[#6b2d8b] text-sm font-semibold uppercase tracking-widest mb-4">Legal</p>
+            <h1 className="font-display font-black text-4xl text-[#1a1a1a] mb-4">Terms of Service</h1>
+            <p className="text-[#555555]">Last updated: 1 November 2024</p>
           </div>
         </section>
 
-        <section className="py-16 px-6 lg:px-8 bg-[#0a0c10]">
-          <div className="max-w-3xl mx-auto prose prose-invert prose-sm prose-headings:font-display prose-headings:text-[#f0f2f5] prose-p:text-[#8892a4] prose-li:text-[#8892a4] prose-a:text-[#e8c84a]">
+        <section className="py-16 px-6 lg:px-8 bg-[#ffffff]">
+          <div className="max-w-3xl mx-auto prose prose-invert prose-sm prose-headings:font-display prose-headings:text-[#1a1a1a] prose-p:text-[#555555] prose-li:text-[#555555] prose-a:text-[#6b2d8b]">
             <h2>1. Acceptance of Terms</h2>
             <p>By using the services of ABH Shipping LLC ("ABH", "we", "us") or by accessing our website at abhshipping.com, you agree to be bound by these Terms of Service and our Privacy Policy. If you do not agree, please do not use our services.</p>
 

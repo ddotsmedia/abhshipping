@@ -73,29 +73,29 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
   return (
     <>
       <Header />
-      <main className="bg-[#0a0c10]">
+      <main className="bg-[#ffffff]">
         <section className="pt-32 pb-20 px-6 lg:px-8 max-w-5xl mx-auto">
-          <div className="inline-flex items-center gap-2 text-sm text-[#8892a4] mb-6">
-            <Link href="/services" className="hover:text-[#e8c84a] transition-colors">Services</Link>
+          <div className="inline-flex items-center gap-2 text-sm text-[#555555] mb-6">
+            <Link href="/services" className="hover:text-[#6b2d8b] transition-colors">Services</Link>
             <span>/</span>
-            <span className="text-[#f0f2f5]">{s.title}</span>
+            <span className="text-[#1a1a1a]">{s.title}</span>
           </div>
           <div className="grid lg:grid-cols-2 gap-14 items-center">
             <div>
-              <div className="w-14 h-14 rounded-2xl bg-[#e8c84a]/10 flex items-center justify-center mb-6">
-                <Icon className="w-7 h-7 text-[#e8c84a]" />
+              <div className="w-14 h-14 rounded-2xl bg-[#7ec322]/10 flex items-center justify-center mb-6">
+                <Icon className="w-7 h-7 text-[#6b2d8b]" />
               </div>
-              <h1 className="font-display text-4xl lg:text-5xl font-extrabold text-[#f0f2f5] mb-5">{s.headline}</h1>
-              <p className="text-[#8892a4] leading-relaxed mb-8">{s.description}</p>
-              <Link href="/quote" className="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-[#e8c84a] text-[#0a0c10] font-semibold hover:bg-[#f0d46a] transition-colors">
+              <h1 className="font-display text-4xl lg:text-5xl font-extrabold text-[#1a1a1a] mb-5">{s.headline}</h1>
+              <p className="text-[#555555] leading-relaxed mb-8">{s.description}</p>
+              <Link href="/quote" className="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-[#7ec322] text-[#ffffff] font-semibold hover:bg-[#8ed132] transition-colors">
                 Get a Quote
               </Link>
             </div>
-            <div className="rounded-2xl bg-[#1c2230] border border-[#2a3347] p-7">
-              <h2 className="font-display font-bold text-[#f0f2f5] mb-5">What's Included</h2>
+            <div className="rounded-2xl bg-[#f5f5f7] border border-[#e0e0e6] p-7">
+              <h2 className="font-display font-bold text-[#1a1a1a] mb-5">What's Included</h2>
               <ul className="space-y-3">
                 {s.features.map(f => (
-                  <li key={f} className="flex items-center gap-3 text-sm text-[#f0f2f5]">
+                  <li key={f} className="flex items-center gap-3 text-sm text-[#1a1a1a]">
                     <CheckCircle2 className="w-4 h-4 text-[#3ddc84] shrink-0" />
                     {f}
                   </li>

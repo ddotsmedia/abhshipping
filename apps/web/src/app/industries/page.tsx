@@ -66,52 +66,52 @@ export default function IndustriesPage() {
       <Header />
       <main className="pt-24">
         {/* Hero */}
-        <section className="bg-[#0a0c10] py-20 px-6 lg:px-8">
+        <section className="bg-[#ffffff] py-20 px-6 lg:px-8">
           <div className="max-w-7xl mx-auto">
-            <p className="text-[#e8c84a] font-semibold text-sm uppercase tracking-widest mb-4">Industries</p>
-            <h1 className="font-display font-black text-4xl lg:text-6xl text-[#f0f2f5] leading-tight mb-6 max-w-3xl">
-              Specialist Logistics for <span className="text-[#e8c84a]">Every Sector</span>
+            <p className="text-[#6b2d8b] font-semibold text-sm uppercase tracking-widest mb-4">Industries</p>
+            <h1 className="font-display font-black text-4xl lg:text-6xl text-[#1a1a1a] leading-tight mb-6 max-w-3xl">
+              Specialist Logistics for <span className="text-[#6b2d8b]">Every Sector</span>
             </h1>
-            <p className="text-[#8892a4] text-lg max-w-2xl leading-relaxed">
+            <p className="text-[#555555] text-lg max-w-2xl leading-relaxed">
               General freight experience isn't enough. We've built dedicated teams with deep commodity knowledge for the industries that matter most to UAE trade.
             </p>
           </div>
         </section>
 
         {/* Industries grid */}
-        <section className="py-20 px-6 lg:px-8 bg-[#0a0c10]">
+        <section className="py-20 px-6 lg:px-8 bg-[#ffffff]">
           <div className="max-w-7xl mx-auto space-y-8">
             {industries.map((ind, idx) => {
               const Icon = ind.icon
               const isEven = idx % 2 === 0
               return (
-                <div key={ind.slug} className="rounded-2xl bg-[#1c2230] border border-[#2a3347] overflow-hidden hover:border-[#e8c84a]/30 transition-colors group">
+                <div key={ind.slug} className="rounded-2xl bg-[#f5f5f7] border border-[#e0e0e6] overflow-hidden hover:border-[#6b2d8b]/30 transition-colors group">
                   <div className={`flex flex-col lg:flex-row ${isEven ? '' : 'lg:flex-row-reverse'} gap-0`}>
                     {/* Info panel */}
                     <div className="flex-1 p-8 lg:p-10">
-                      <div className="w-12 h-12 rounded-xl bg-[#e8c84a]/10 flex items-center justify-center mb-5">
-                        <Icon className="w-6 h-6 text-[#e8c84a]" />
+                      <div className="w-12 h-12 rounded-xl bg-[#7ec322]/10 flex items-center justify-center mb-5">
+                        <Icon className="w-6 h-6 text-[#6b2d8b]" />
                       </div>
-                      <p className="text-xs font-semibold text-[#e8c84a] uppercase tracking-widest mb-2">{ind.title}</p>
-                      <h2 className="font-display font-bold text-2xl text-[#f0f2f5] mb-4 group-hover:text-[#e8c84a] transition-colors">
+                      <p className="text-xs font-semibold text-[#6b2d8b] uppercase tracking-widest mb-2">{ind.title}</p>
+                      <h2 className="font-display font-bold text-2xl text-[#1a1a1a] mb-4 group-hover:text-[#6b2d8b] transition-colors">
                         {ind.headline}
                       </h2>
-                      <p className="text-sm text-[#8892a4] leading-relaxed mb-6">{ind.desc}</p>
+                      <p className="text-sm text-[#555555] leading-relaxed mb-6">{ind.desc}</p>
                       <Link
                         href="/quote"
-                        className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-[#e8c84a] text-[#0a0c10] font-semibold text-sm hover:bg-[#f0d46a] transition-colors"
+                        className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-[#7ec322] text-[#ffffff] font-semibold text-sm hover:bg-[#8ed132] transition-colors"
                       >
                         Get a Quote <ArrowRight className="w-4 h-4" />
                       </Link>
                     </div>
 
                     {/* Highlights panel */}
-                    <div className="lg:w-72 bg-[#0a0c10]/50 border-t lg:border-t-0 border-l-0 lg:border-l border-[#2a3347] p-8 lg:p-10">
-                      <p className="text-xs font-semibold text-[#8892a4] uppercase tracking-widest mb-4">Key Capabilities</p>
+                    <div className="lg:w-72 bg-[#ffffff]/50 border-t lg:border-t-0 border-l-0 lg:border-l border-[#e0e0e6] p-8 lg:p-10">
+                      <p className="text-xs font-semibold text-[#555555] uppercase tracking-widest mb-4">Key Capabilities</p>
                       <ul className="space-y-3">
                         {ind.highlights.map((h) => (
-                          <li key={h} className="flex items-start gap-2.5 text-sm text-[#f0f2f5]">
-                            <span className="w-1.5 h-1.5 rounded-full bg-[#e8c84a] mt-2 shrink-0" />
+                          <li key={h} className="flex items-start gap-2.5 text-sm text-[#1a1a1a]">
+                            <span className="w-1.5 h-1.5 rounded-full bg-[#7ec322] mt-2 shrink-0" />
                             {h}
                           </li>
                         ))}
@@ -127,16 +127,16 @@ export default function IndustriesPage() {
         {/* CTA */}
         <section className="py-20 px-6 lg:px-8 bg-[#111520]">
           <div className="max-w-4xl mx-auto text-center">
-            <Ship className="w-12 h-12 text-[#e8c84a] mx-auto mb-6" />
-            <h2 className="font-display font-black text-3xl lg:text-4xl text-[#f0f2f5] mb-5">
+            <Ship className="w-12 h-12 text-[#6b2d8b] mx-auto mb-6" />
+            <h2 className="font-display font-black text-3xl lg:text-4xl text-[#1a1a1a] mb-5">
               Don't see your industry?
             </h2>
-            <p className="text-[#8892a4] text-lg mb-8 max-w-xl mx-auto">
+            <p className="text-[#555555] text-lg mb-8 max-w-xl mx-auto">
               We handle all commodity types. Contact our team to discuss your specific logistics requirements.
             </p>
             <Link
               href="/contact"
-              className="inline-flex items-center gap-2 px-8 py-4 rounded-xl bg-[#e8c84a] text-[#0a0c10] font-bold text-base hover:bg-[#f0d46a] transition-colors"
+              className="inline-flex items-center gap-2 px-8 py-4 rounded-xl bg-[#7ec322] text-[#ffffff] font-bold text-base hover:bg-[#8ed132] transition-colors"
             >
               Talk to an Expert <ArrowRight className="w-5 h-5" />
             </Link>

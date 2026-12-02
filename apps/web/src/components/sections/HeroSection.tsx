@@ -62,7 +62,7 @@ export function HeroSection() {
               value={trackingNumber}
               onChange={(e) => setTrackingNumber(e.target.value)}
               placeholder="Enter tracking number…"
-              className="w-full pl-10 pr-4 py-3.5 rounded bg-white/90 text-gray-800 placeholder:text-gray-400 focus:outline-none focus:ring-2 focus:ring-[#7ec322] text-sm"
+              className="w-full pl-10 pr-4 py-3.5 rounded bg-white/90 text-gray-800 placeholder:text-gray-400 focus:outline-none focus:ring-2 focus:ring-[#6b2d8b] text-sm"
             />
           </div>
           <button
