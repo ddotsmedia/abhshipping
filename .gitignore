@@ -18,6 +18,9 @@ out
 # Prisma — migrations ARE committed (needed for prisma migrate deploy)
 # apps/web/prisma/migrations
 
+# TypeScript
+*.tsbuildinfo
+
 # Misc
 .DS_Store
 *.log
