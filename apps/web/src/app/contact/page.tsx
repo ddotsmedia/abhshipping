@@ -36,7 +36,7 @@ export default function ContactPage() {
             <div className="lg:col-span-2 space-y-4">
               {info.map(({ icon: Icon, label, value, href }) => (
                 <div key={label} className="flex items-start gap-4 p-5 rounded-2xl bg-[#f5f5f7] border border-[#e0e0e6]">
-                  <div className="w-10 h-10 rounded-lg bg-[#7ec322]/10 flex items-center justify-center shrink-0">
+                  <div className="w-10 h-10 rounded-lg bg-[#5cb85c]/10 flex items-center justify-center shrink-0">
                     <Icon className="w-5 h-5 text-[#6b2d8b]" />
                   </div>
                   <div>

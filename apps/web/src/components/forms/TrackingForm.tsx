@@ -6,7 +6,7 @@ import { Search, Package, Plane, CheckCircle2, Clock, MapPin, AlertCircle } from
 import { trpc } from '@/lib/trpc'
 
 const statusConfig = {
-  IN_TRANSIT: { label: 'In Transit', color: 'text-[#6b2d8b]', bg: 'bg-[#7ec322]/10', icon: Plane },
+  IN_TRANSIT: { label: 'In Transit', color: 'text-[#6b2d8b]', bg: 'bg-[#5cb85c]/10', icon: Plane },
   DELIVERED: { label: 'Delivered', color: 'text-[#3ddc84]', bg: 'bg-[#3ddc84]/10', icon: CheckCircle2 },
   PENDING: { label: 'Pending', color: 'text-[#555555]', bg: 'bg-[#555555]/10', icon: Clock },
   EXCEPTION: { label: 'Exception', color: 'text-[#ff5c5c]', bg: 'bg-[#ff5c5c]/10', icon: AlertCircle },
@@ -56,7 +56,7 @@ export function TrackingForm({ searchParams: _ }: { searchParams?: Promise<{ q?:
         <button
           type="submit"
           disabled={isLoading}
-          className="px-6 py-4 rounded-xl bg-[#7ec322] text-[#ffffff] font-semibold text-sm hover:bg-[#8ed132] disabled:opacity-60 transition-colors whitespace-nowrap"
+          className="px-6 py-4 rounded-xl bg-[#5cb85c] text-[#ffffff] font-semibold text-sm hover:bg-[#4cae4c] disabled:opacity-60 transition-colors whitespace-nowrap"
         >
           {isLoading ? 'Searching…' : 'Track'}
         </button>
@@ -109,7 +109,7 @@ export function TrackingForm({ searchParams: _ }: { searchParams?: Promise<{ q?:
             <ol className="relative border-l border-[#e0e0e6] ml-2 space-y-6">
               {data.events.map((ev, i) => (
                 <li key={i} className="ml-5">
-                  <span className={`absolute -left-2 flex items-center justify-center w-4 h-4 rounded-full ${i === 0 ? 'bg-[#7ec322]' : 'bg-[#e0e0e6]'}`}>
+                  <span className={`absolute -left-2 flex items-center justify-center w-4 h-4 rounded-full ${i === 0 ? 'bg-[#5cb85c]' : 'bg-[#e0e0e6]'}`}>
                     <span className={`w-2 h-2 rounded-full ${i === 0 ? 'bg-[#ffffff]' : 'bg-[#555555]'}`} />
                   </span>
                   <div className={i === 0 ? '' : 'opacity-70'}>

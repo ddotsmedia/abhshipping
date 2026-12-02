@@ -18,9 +18,9 @@ export function NewsletterSection() {
   }
 
   return (
-    <section className="py-20 px-6 lg:px-8 bg-[#111520]">
+    <section className="py-20 px-6 lg:px-8 bg-[#f8f4fc]">
       <div className="max-w-2xl mx-auto text-center">
-        <div className="w-12 h-12 rounded-xl bg-[#7ec322]/10 flex items-center justify-center mx-auto mb-6">
+        <div className="w-12 h-12 rounded-xl bg-[#5cb85c]/10 flex items-center justify-center mx-auto mb-6">
           <Mail className="w-6 h-6 text-[#6b2d8b]" />
         </div>
         <h2 className="font-display font-black text-3xl text-[#1a1a1a] mb-4">
@@ -48,7 +48,7 @@ export function NewsletterSection() {
             <button
               type="submit"
               disabled={loading}
-              className="px-6 py-3 rounded-xl bg-[#7ec322] text-[#ffffff] font-semibold text-sm hover:bg-[#8ed132] disabled:opacity-60 transition-colors whitespace-nowrap"
+              className="px-6 py-3 rounded-xl bg-[#5cb85c] text-[#ffffff] font-semibold text-sm hover:bg-[#4cae4c] disabled:opacity-60 transition-colors whitespace-nowrap"
             >
               {loading ? 'Subscribing…' : 'Subscribe'}
             </button>

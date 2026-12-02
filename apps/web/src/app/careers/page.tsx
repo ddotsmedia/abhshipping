@@ -88,7 +88,7 @@ export default function CareersPage() {
                 const Icon = v.icon
                 return (
                   <div key={v.title} className="p-6 rounded-2xl bg-[#f5f5f7] border border-[#e0e0e6]">
-                    <div className="w-10 h-10 rounded-xl bg-[#7ec322]/10 flex items-center justify-center mb-4">
+                    <div className="w-10 h-10 rounded-xl bg-[#5cb85c]/10 flex items-center justify-center mb-4">
                       <Icon className="w-5 h-5 text-[#6b2d8b]" />
                     </div>
                     <h3 className="font-display font-bold text-[#1a1a1a] mb-2">{v.title}</h3>
@@ -101,7 +101,7 @@ export default function CareersPage() {
         </section>
 
         {/* Open roles */}
-        <section className="py-20 px-6 lg:px-8 bg-[#111520]">
+        <section className="py-20 px-6 lg:px-8 bg-[#f8f4fc]">
           <div className="max-w-7xl mx-auto">
             <h2 className="font-display font-bold text-2xl text-[#1a1a1a] mb-10">Open Positions</h2>
             <div className="space-y-4">
@@ -110,7 +110,7 @@ export default function CareersPage() {
                   <div className="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-4">
                     <div className="flex-1">
                       <div className="flex flex-wrap items-center gap-2 mb-2">
-                        <span className="text-xs font-semibold text-[#6b2d8b] bg-[#7ec322]/10 px-2.5 py-1 rounded-full">
+                        <span className="text-xs font-semibold text-[#6b2d8b] bg-[#5cb85c]/10 px-2.5 py-1 rounded-full">
                           {job.department}
                         </span>
                       </div>
@@ -125,7 +125,7 @@ export default function CareersPage() {
                     </div>
                     <Link
                       href="/contact"
-                      className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-[#7ec322] text-[#ffffff] font-semibold text-sm hover:bg-[#8ed132] transition-colors whitespace-nowrap self-start"
+                      className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-[#5cb85c] text-[#ffffff] font-semibold text-sm hover:bg-[#4cae4c] transition-colors whitespace-nowrap self-start"
                     >
                       Apply Now <ArrowRight className="w-4 h-4" />
                     </Link>
@@ -139,7 +139,7 @@ export default function CareersPage() {
               <p className="text-[#555555] mb-6">Send us your CV and we'll keep you in mind for future openings that match your profile.</p>
               <Link
                 href="/contact"
-                className="inline-flex items-center gap-2 px-6 py-3 rounded-xl border border-[#6b2d8b] text-[#6b2d8b] font-semibold text-sm hover:bg-[#7ec322]/10 transition-colors"
+                className="inline-flex items-center gap-2 px-6 py-3 rounded-xl border border-[#6b2d8b] text-[#6b2d8b] font-semibold text-sm hover:bg-[#5cb85c]/10 transition-colors"
               >
                 Send Your CV <ArrowRight className="w-4 h-4" />
               </Link>

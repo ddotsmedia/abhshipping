@@ -96,9 +96,9 @@ export function ShipmentPlannerSection() {
                 className={cn(
                   'w-9 h-9 rounded-full flex items-center justify-center text-sm font-bold transition-all',
                   step === s
-                    ? 'bg-[#7ec322] text-[#ffffff]'
+                    ? 'bg-[#5cb85c] text-[#ffffff]'
                     : step > s
-                      ? 'bg-[#7ec322]/30 text-[#6b2d8b] cursor-pointer'
+                      ? 'bg-[#5cb85c]/30 text-[#6b2d8b] cursor-pointer'
                       : 'bg-[#f5f5f7] border border-[#e0e0e6] text-[#555555]',
                 )}
               >
@@ -108,7 +108,7 @@ export function ShipmentPlannerSection() {
                 <div
                   className={cn(
                     'w-16 h-0.5 rounded transition-all',
-                    step > s ? 'bg-[#7ec322]/50' : 'bg-[#e0e0e6]',
+                    step > s ? 'bg-[#5cb85c]/50' : 'bg-[#e0e0e6]',
                   )}
                 />
               )}
@@ -137,7 +137,7 @@ export function ShipmentPlannerSection() {
                       className={cn(
                         'p-5 rounded-xl border text-left transition-all duration-200 hover:-translate-y-0.5',
                         cargo === ct.id
-                          ? 'border-[#6b2d8b] bg-[#7ec322]/5'
+                          ? 'border-[#6b2d8b] bg-[#5cb85c]/5'
                           : 'border-[#e0e0e6] hover:border-[#6b2d8b]/50',
                       )}
                     >
@@ -169,7 +169,7 @@ export function ShipmentPlannerSection() {
                     className={cn(
                       'p-5 rounded-xl border text-left transition-all duration-200 hover:-translate-y-0.5',
                       priority === p.id
-                        ? 'border-[#6b2d8b] bg-[#7ec322]/5'
+                        ? 'border-[#6b2d8b] bg-[#5cb85c]/5'
                         : 'border-[#e0e0e6] hover:border-[#6b2d8b]/50',
                     )}
                   >

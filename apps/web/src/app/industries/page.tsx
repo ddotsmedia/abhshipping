@@ -89,7 +89,7 @@ export default function IndustriesPage() {
                   <div className={`flex flex-col lg:flex-row ${isEven ? '' : 'lg:flex-row-reverse'} gap-0`}>
                     {/* Info panel */}
                     <div className="flex-1 p-8 lg:p-10">
-                      <div className="w-12 h-12 rounded-xl bg-[#7ec322]/10 flex items-center justify-center mb-5">
+                      <div className="w-12 h-12 rounded-xl bg-[#5cb85c]/10 flex items-center justify-center mb-5">
                         <Icon className="w-6 h-6 text-[#6b2d8b]" />
                       </div>
                       <p className="text-xs font-semibold text-[#6b2d8b] uppercase tracking-widest mb-2">{ind.title}</p>
@@ -99,7 +99,7 @@ export default function IndustriesPage() {
                       <p className="text-sm text-[#555555] leading-relaxed mb-6">{ind.desc}</p>
                       <Link
                         href="/quote"
-                        className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-[#7ec322] text-[#ffffff] font-semibold text-sm hover:bg-[#8ed132] transition-colors"
+                        className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-[#5cb85c] text-[#ffffff] font-semibold text-sm hover:bg-[#4cae4c] transition-colors"
                       >
                         Get a Quote <ArrowRight className="w-4 h-4" />
                       </Link>
@@ -111,7 +111,7 @@ export default function IndustriesPage() {
                       <ul className="space-y-3">
                         {ind.highlights.map((h) => (
                           <li key={h} className="flex items-start gap-2.5 text-sm text-[#1a1a1a]">
-                            <span className="w-1.5 h-1.5 rounded-full bg-[#7ec322] mt-2 shrink-0" />
+                            <span className="w-1.5 h-1.5 rounded-full bg-[#5cb85c] mt-2 shrink-0" />
                             {h}
                           </li>
                         ))}
@@ -125,7 +125,7 @@ export default function IndustriesPage() {
         </section>
 
         {/* CTA */}
-        <section className="py-20 px-6 lg:px-8 bg-[#111520]">
+        <section className="py-20 px-6 lg:px-8 bg-[#f8f4fc]">
           <div className="max-w-4xl mx-auto text-center">
             <Ship className="w-12 h-12 text-[#6b2d8b] mx-auto mb-6" />
             <h2 className="font-display font-black text-3xl lg:text-4xl text-[#1a1a1a] mb-5">
@@ -136,7 +136,7 @@ export default function IndustriesPage() {
             </p>
             <Link
               href="/contact"
-              className="inline-flex items-center gap-2 px-8 py-4 rounded-xl bg-[#7ec322] text-[#ffffff] font-bold text-base hover:bg-[#8ed132] transition-colors"
+              className="inline-flex items-center gap-2 px-8 py-4 rounded-xl bg-[#5cb85c] text-[#ffffff] font-bold text-base hover:bg-[#4cae4c] transition-colors"
             >
               Talk to an Expert <ArrowRight className="w-5 h-5" />
             </Link>

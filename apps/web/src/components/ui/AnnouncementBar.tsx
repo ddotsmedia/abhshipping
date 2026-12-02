@@ -9,7 +9,7 @@ export function AnnouncementBar() {
   if (!visible) return null
 
   return (
-    <div className="bg-[#7ec322] text-[#ffffff] py-2 px-4 relative z-50">
+    <div className="bg-[#5cb85c] text-[#ffffff] py-2 px-4 relative z-50">
       <div className="max-w-7xl mx-auto flex items-center justify-center gap-3 text-sm font-semibold text-center">
         <Megaphone className="w-4 h-4 shrink-0" />
         <span>

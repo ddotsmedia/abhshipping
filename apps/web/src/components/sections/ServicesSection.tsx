@@ -129,14 +129,14 @@ export function ServicesSection() {
               <ul className="space-y-3 mb-10">
                 {active.points.map((point) => (
                   <li key={point} className="flex items-start gap-3">
-                    <span className="mt-1.5 w-1.5 h-1.5 rounded-full bg-[#7ec322] shrink-0" />
+                    <span className="mt-1.5 w-1.5 h-1.5 rounded-full bg-[#5cb85c] shrink-0" />
                     <span className="text-[#1a1a1a] text-sm">{point}</span>
                   </li>
                 ))}
               </ul>
               <Link
                 href={active.href}
-                className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-[#7ec322] text-[#ffffff] font-semibold text-sm hover:bg-[#8ed132] transition-colors"
+                className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-[#5cb85c] text-[#ffffff] font-semibold text-sm hover:bg-[#4cae4c] transition-colors"
               >
                 Learn more
                 <ArrowRight className="w-4 h-4" />

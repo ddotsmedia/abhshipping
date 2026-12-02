@@ -48,7 +48,7 @@ export function HeroSection() {
         {/* Single CTA matching original */}
         <Link
           href="/about"
-          className="inline-flex items-center gap-2 px-8 py-4 rounded bg-[#7ec322] text-white font-bold text-sm hover:bg-[#6aaa1a] transition-colors uppercase tracking-wide"
+          className="inline-flex items-center gap-2 px-8 py-4 rounded bg-[#5cb85c] text-white font-bold text-sm hover:bg-[#4cae4c] transition-colors uppercase tracking-wide"
         >
           Explore More
         </Link>

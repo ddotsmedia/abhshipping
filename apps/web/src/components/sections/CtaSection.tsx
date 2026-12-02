@@ -15,7 +15,7 @@ export function CtaSection() {
           </p>
           <Link
             href="/contact"
-            className="inline-flex items-center gap-2 px-8 py-4 rounded-xl bg-[#7ec322] text-white font-semibold hover:bg-[#6aaa1a] transition-colors"
+            className="inline-flex items-center gap-2 px-8 py-4 rounded-xl bg-[#5cb85c] text-white font-semibold hover:bg-[#4cae4c] transition-colors"
           >
             Contact Us
             <ArrowRight className="w-4 h-4" />
@@ -48,7 +48,7 @@ export function CtaSection() {
                 key={cap}
                 className="flex items-center gap-3 px-5 py-4 rounded-xl bg-[#f5f5f7] border border-[#e0e0e6]"
               >
-                <span className="w-2 h-2 rounded-full bg-[#7ec322] shrink-0" />
+                <span className="w-2 h-2 rounded-full bg-[#5cb85c] shrink-0" />
                 <span className="text-[#1a1a1a] text-sm font-medium">{cap}</span>
               </div>
             ))}
@@ -70,7 +70,7 @@ export function CtaSection() {
               </a>
               <Link
                 href="/quote"
-                className="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-[#7ec322] text-[#ffffff] font-semibold text-sm hover:bg-[#8ed132] transition-colors"
+                className="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-[#5cb85c] text-[#ffffff] font-semibold text-sm hover:bg-[#4cae4c] transition-colors"
               >
                 Get A Quote
                 <ArrowRight className="w-4 h-4" />

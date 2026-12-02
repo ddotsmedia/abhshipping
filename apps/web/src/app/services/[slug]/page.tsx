@@ -82,12 +82,12 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
           </div>
           <div className="grid lg:grid-cols-2 gap-14 items-center">
             <div>
-              <div className="w-14 h-14 rounded-2xl bg-[#7ec322]/10 flex items-center justify-center mb-6">
+              <div className="w-14 h-14 rounded-2xl bg-[#5cb85c]/10 flex items-center justify-center mb-6">
                 <Icon className="w-7 h-7 text-[#6b2d8b]" />
               </div>
               <h1 className="font-display text-4xl lg:text-5xl font-extrabold text-[#1a1a1a] mb-5">{s.headline}</h1>
               <p className="text-[#555555] leading-relaxed mb-8">{s.description}</p>
-              <Link href="/quote" className="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-[#7ec322] text-[#ffffff] font-semibold hover:bg-[#8ed132] transition-colors">
+              <Link href="/quote" className="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-[#5cb85c] text-[#ffffff] font-semibold hover:bg-[#4cae4c] transition-colors">
                 Get a Quote
               </Link>
             </div>

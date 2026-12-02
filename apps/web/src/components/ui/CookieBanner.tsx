@@ -45,7 +45,7 @@ export function CookieBanner() {
           </button>
           <button
             onClick={accept}
-            className="px-5 py-2 rounded-lg bg-[#7ec322] text-[#ffffff] text-sm font-semibold hover:bg-[#8ed132] transition-colors"
+            className="px-5 py-2 rounded-lg bg-[#5cb85c] text-[#ffffff] text-sm font-semibold hover:bg-[#4cae4c] transition-colors"
           >
             Accept
           </button>

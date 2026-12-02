@@ -70,7 +70,7 @@ export function Header() {
               <div className="flex items-center gap-1.5">
                 <div className="relative w-10 h-10">
                   <div className="absolute inset-0 rounded-full bg-[#6b2d8b] opacity-80" style={{ clipPath: 'ellipse(55% 70% at 50% 50%)' }} />
-                  <div className="absolute bottom-0 right-0 w-5 h-5 rounded-full bg-[#7ec322]" />
+                  <div className="absolute bottom-0 right-0 w-5 h-5 rounded-full bg-[#5cb85c]" />
                 </div>
                 <div className="leading-tight">
                   <div className="font-bold text-lg text-[#6b2d8b] leading-none">abh</div>

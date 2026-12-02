@@ -29,7 +29,7 @@ export function Footer() {
           {/* Brand */}
           <div className="lg:col-span-1">
             <Link href="/" className="flex items-center gap-2.5 mb-4">
-              <div className="w-8 h-8 rounded-lg bg-[#7ec322] flex items-center justify-center">
+              <div className="w-8 h-8 rounded-lg bg-[#5cb85c] flex items-center justify-center">
                 <Ship className="w-4 h-4 text-[#ffffff]" strokeWidth={2.5} />
               </div>
               <span className="font-display font-bold text-xl text-white">
@@ -52,14 +52,14 @@ export function Footer() {
                 </div>
                 <a
                   href="tel:+971529818073"
-                  className="flex items-center gap-2 text-sm text-purple-200 hover:text-[#7ec322] transition-colors"
+                  className="flex items-center gap-2 text-sm text-purple-200 hover:text-[#5cb85c] transition-colors"
                 >
                   <Phone className="w-4 h-4 shrink-0" />
                   +971 52 981 8073
                 </a>
                 <a
                   href="tel:+97142736422"
-                  className="flex items-center gap-2 text-sm text-purple-200 hover:text-[#7ec322] transition-colors"
+                  className="flex items-center gap-2 text-sm text-purple-200 hover:text-[#5cb85c] transition-colors"
                 >
                   <Phone className="w-4 h-4 shrink-0" />
                   +971 4 273 6422
@@ -82,14 +82,14 @@ export function Footer() {
                 </div>
                 <a
                   href="tel:+917356323289"
-                  className="flex items-center gap-2 text-sm text-purple-200 hover:text-[#7ec322] transition-colors"
+                  className="flex items-center gap-2 text-sm text-purple-200 hover:text-[#5cb85c] transition-colors"
                 >
                   <Phone className="w-4 h-4 shrink-0" />
                   +91 73563 23289
                 </a>
                 <a
                   href="tel:+914662080161"
-                  className="flex items-center gap-2 text-sm text-purple-200 hover:text-[#7ec322] transition-colors"
+                  className="flex items-center gap-2 text-sm text-purple-200 hover:text-[#5cb85c] transition-colors"
                 >
                   <Phone className="w-4 h-4 shrink-0" />
                   +91 466 208 0161
@@ -99,7 +99,7 @@ export function Footer() {
 
             <a
               href="mailto:info@abhshipping.com"
-              className="flex items-center gap-2 text-sm text-purple-200 hover:text-[#7ec322] transition-colors"
+              className="flex items-center gap-2 text-sm text-purple-200 hover:text-[#5cb85c] transition-colors"
             >
               <Mail className="w-4 h-4 shrink-0" />
               info@abhshipping.com
@@ -114,7 +114,7 @@ export function Footer() {
                 <li key={item.href}>
                   <Link
                     href={item.href}
-                    className="text-sm text-purple-200 hover:text-[#7ec322] transition-colors"
+                    className="text-sm text-purple-200 hover:text-[#5cb85c] transition-colors"
                   >
                     {item.label}
                   </Link>
@@ -131,7 +131,7 @@ export function Footer() {
                 <li key={item.href}>
                   <Link
                     href={item.href}
-                    className="text-sm text-purple-200 hover:text-[#7ec322] transition-colors"
+                    className="text-sm text-purple-200 hover:text-[#5cb85c] transition-colors"
                   >
                     {item.label}
                   </Link>
@@ -147,7 +147,7 @@ export function Footer() {
               <li>
                 <Link
                   href="/tracking"
-                  className="text-sm text-purple-200 hover:text-[#7ec322] transition-colors"
+                  className="text-sm text-purple-200 hover:text-[#5cb85c] transition-colors"
                 >
                   Track Shipment
                 </Link>
@@ -155,7 +155,7 @@ export function Footer() {
               <li>
                 <Link
                   href="/quote"
-                  className="text-sm text-purple-200 hover:text-[#7ec322] transition-colors"
+                  className="text-sm text-purple-200 hover:text-[#5cb85c] transition-colors"
                 >
                   Get a Quote
                 </Link>
@@ -163,7 +163,7 @@ export function Footer() {
               <li>
                 <Link
                   href="/faq"
-                  className="text-sm text-purple-200 hover:text-[#7ec322] transition-colors"
+                  className="text-sm text-purple-200 hover:text-[#5cb85c] transition-colors"
                 >
                   FAQ
                 </Link>
@@ -171,7 +171,7 @@ export function Footer() {
               <li>
                 <Link
                   href="/privacy"
-                  className="text-sm text-purple-200 hover:text-[#7ec322] transition-colors"
+                  className="text-sm text-purple-200 hover:text-[#5cb85c] transition-colors"
                 >
                   Privacy Policy
                 </Link>
@@ -179,7 +179,7 @@ export function Footer() {
               <li>
                 <Link
                   href="/terms"
-                  className="text-sm text-purple-200 hover:text-[#7ec322] transition-colors"
+                  className="text-sm text-purple-200 hover:text-[#5cb85c] transition-colors"
                 >
                   Terms of Service
                 </Link>

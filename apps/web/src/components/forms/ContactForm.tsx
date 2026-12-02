@@ -56,7 +56,7 @@ export function ContactForm() {
         {errors.message && <p className="mt-1 text-xs text-[#ff5c5c]">{errors.message.message}</p>}
       </div>
       {mutation.isError && <p className="text-xs text-[#ff5c5c]">Failed to send. Please try again.</p>}
-      <button type="submit" disabled={mutation.isPending} className="w-full py-3.5 rounded-xl bg-[#7ec322] text-[#ffffff] font-bold hover:bg-[#8ed132] disabled:opacity-60 transition-colors">
+      <button type="submit" disabled={mutation.isPending} className="w-full py-3.5 rounded-xl bg-[#5cb85c] text-[#ffffff] font-bold hover:bg-[#4cae4c] disabled:opacity-60 transition-colors">
         {mutation.isPending ? 'Sending…' : 'Send Message'}
       </button>
     </form>

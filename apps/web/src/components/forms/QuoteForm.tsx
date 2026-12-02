@@ -119,7 +119,7 @@ export function QuoteForm() {
       <button
         type="submit"
         disabled={mutation.isPending}
-        className="w-full py-4 rounded-xl bg-[#7ec322] text-[#ffffff] font-bold hover:bg-[#8ed132] disabled:opacity-60 transition-colors"
+        className="w-full py-4 rounded-xl bg-[#5cb85c] text-[#ffffff] font-bold hover:bg-[#4cae4c] disabled:opacity-60 transition-colors"
       >
         {mutation.isPending ? 'Sending…' : 'Request Quote'}
       </button>

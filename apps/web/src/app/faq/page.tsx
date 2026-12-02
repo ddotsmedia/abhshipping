@@ -149,7 +149,7 @@ export default function FaqPage() {
               <p className="text-[#555555] mb-6">Our team is available 24/7 to assist with any logistics enquiry.</p>
               <Link
                 href="/contact"
-                className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-[#7ec322] text-[#ffffff] font-semibold text-sm hover:bg-[#8ed132] transition-colors"
+                className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-[#5cb85c] text-[#ffffff] font-semibold text-sm hover:bg-[#4cae4c] transition-colors"
               >
                 Contact Us
               </Link>

@@ -48,7 +48,7 @@ export function WhyUsSection() {
             </p>
             <Link
               href="/about"
-              className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-[#7ec322] text-[#ffffff] font-semibold text-sm hover:bg-[#8ed132] transition-colors"
+              className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-[#5cb85c] text-[#ffffff] font-semibold text-sm hover:bg-[#4cae4c] transition-colors"
             >
               Explore
               <ArrowRight className="w-4 h-4" />
@@ -64,7 +64,7 @@ export function WhyUsSection() {
                   key={pillar.title}
                   className="p-6 rounded-2xl bg-[#ebebef] border border-[#e0e0e6]"
                 >
-                  <div className="w-10 h-10 rounded-lg bg-[#7ec322]/10 flex items-center justify-center mb-4">
+                  <div className="w-10 h-10 rounded-lg bg-[#5cb85c]/10 flex items-center justify-center mb-4">
                     <Icon className="w-5 h-5 text-[#6b2d8b]" />
                   </div>
                   <h3 className="font-display font-bold text-[#1a1a1a] text-sm mb-2">

@@ -13,7 +13,7 @@ export function StatsSection() {
         <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-8 lg:gap-10">
           {stats.map((stat) => (
             <div key={stat.label} className="text-center">
-              <div className="font-display text-4xl lg:text-5xl font-extrabold text-[#7ec322] mb-1">
+              <div className="font-display text-4xl lg:text-5xl font-extrabold text-[#5cb85c] mb-1">
                 {stat.value}
               </div>
               <div className="font-semibold text-white mb-1">{stat.label}</div>

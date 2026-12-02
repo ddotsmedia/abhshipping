@@ -48,7 +48,7 @@ const industries = [
 
 export function IndustriesSection() {
   return (
-    <section className="py-24 bg-[#0d0f14]">
+    <section className="py-24 bg-[white]">
       <div className="max-w-7xl mx-auto px-6 lg:px-8">
         <div className="text-center mb-14">
           <p className="text-sm font-semibold text-[#6b2d8b] uppercase tracking-widest mb-3">
@@ -72,7 +72,7 @@ export function IndustriesSection() {
                 href={industry.href}
                 className="group p-6 rounded-2xl bg-[#f5f5f7] border border-[#e0e0e6] hover:border-[#6b2d8b]/50 transition-all duration-300 hover:-translate-y-1"
               >
-                <div className="w-11 h-11 rounded-xl bg-[#ebebef] flex items-center justify-center mb-4 group-hover:bg-[#7ec322]/10 transition-colors">
+                <div className="w-11 h-11 rounded-xl bg-[#ebebef] flex items-center justify-center mb-4 group-hover:bg-[#5cb85c]/10 transition-colors">
                   <Icon className="w-5 h-5 text-[#6b2d8b]" />
                 </div>
                 <h3 className="font-display font-bold text-[#1a1a1a] mb-2 text-sm leading-snug">

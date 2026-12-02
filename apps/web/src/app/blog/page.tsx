@@ -95,7 +95,7 @@ export default function BlogPage() {
             {categories.map((cat) => (
               <button
                 key={cat}
-                className={`px-4 py-1.5 rounded-full text-sm font-medium transition-colors ${cat === 'All' ? 'bg-[#7ec322] text-[#ffffff]' : 'text-[#555555] border border-[#e0e0e6] hover:border-[#6b2d8b] hover:text-[#6b2d8b]'}`}
+                className={`px-4 py-1.5 rounded-full text-sm font-medium transition-colors ${cat === 'All' ? 'bg-[#5cb85c] text-[#ffffff]' : 'text-[#555555] border border-[#e0e0e6] hover:border-[#6b2d8b] hover:text-[#6b2d8b]'}`}
               >
                 {cat}
               </button>
@@ -114,7 +114,7 @@ export default function BlogPage() {
                   className="group p-8 rounded-2xl bg-[#f5f5f7] border border-[#e0e0e6] hover:border-[#6b2d8b]/40 transition-colors flex flex-col"
                 >
                   <div className="flex items-center gap-2 mb-4">
-                    <span className="text-xs font-semibold text-[#6b2d8b] bg-[#7ec322]/10 px-2.5 py-1 rounded-full flex items-center gap-1.5">
+                    <span className="text-xs font-semibold text-[#6b2d8b] bg-[#5cb85c]/10 px-2.5 py-1 rounded-full flex items-center gap-1.5">
                       <Tag className="w-3 h-3" />{post.category}
                     </span>
                     <span className="text-xs text-[#555555] bg-[#e0e0e6] px-2.5 py-1 rounded-full">Featured</span>
@@ -143,7 +143,7 @@ export default function BlogPage() {
                   className="group flex flex-col sm:flex-row gap-5 p-6 rounded-2xl bg-[#f5f5f7] border border-[#e0e0e6] hover:border-[#6b2d8b]/40 transition-colors"
                 >
                   <div className="flex-1">
-                    <span className="text-xs font-semibold text-[#6b2d8b] bg-[#7ec322]/10 px-2.5 py-1 rounded-full inline-flex items-center gap-1.5 mb-3">
+                    <span className="text-xs font-semibold text-[#6b2d8b] bg-[#5cb85c]/10 px-2.5 py-1 rounded-full inline-flex items-center gap-1.5 mb-3">
                       <Tag className="w-3 h-3" />{post.category}
                     </span>
                     <h2 className="font-display font-bold text-lg text-[#1a1a1a] mb-2 group-hover:text-[#6b2d8b] transition-colors leading-snug">
