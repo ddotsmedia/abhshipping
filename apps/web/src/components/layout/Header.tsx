@@ -2,13 +2,15 @@
 
 import { useState, useEffect } from 'react'
 import Link from 'next/link'
-import { Menu, X, Ship } from 'lucide-react'
+import { Menu, X, MapPin, Mail, Phone, Facebook, Twitter, Instagram, Linkedin } from 'lucide-react'
 import { cn } from '@/lib/utils'
 
 const navLinks = [
+  { href: '/', label: 'Home' },
   { href: '/about', label: 'About Us' },
   { href: '/services', label: 'Services' },
   { href: '/blog', label: 'News & Blogs' },
+  { href: '/knowledge-center', label: 'Knowledge Center' },
   { href: '/careers', label: 'Career' },
   { href: '/contact', label: 'Contact Us' },
 ]
@@ -24,81 +26,102 @@ export function Header() {
   }, [])
 
   return (
-    <header
-      className={cn(
-        'fixed top-0 left-0 right-0 z-50 transition-all duration-300',
-        scrolled
-          ? 'bg-[#0a0c10]/95 backdrop-blur-md border-b border-[#2a3347]'
-          : 'bg-transparent',
-      )}
-    >
-      <div className="max-w-7xl mx-auto px-6 lg:px-8">
-        <div className="flex items-center justify-between h-16 lg:h-20">
-          {/* Logo */}
-          <Link href="/" className="flex items-center gap-2.5 group">
-            <div className="w-8 h-8 rounded-lg bg-[#e8c84a] flex items-center justify-center">
-              <Ship className="w-4 h-4 text-[#0a0c10]" strokeWidth={2.5} />
+    <header className="fixed top-0 left-0 right-0 z-50">
+      {/* Top info bar */}
+      <div className="hidden lg:block bg-white border-b border-gray-200">
+        <div className="max-w-7xl mx-auto px-6 lg:px-8">
+          <div className="flex items-center justify-between h-10 text-xs text-gray-600">
+            <div className="flex items-center gap-6">
+              <span className="flex items-center gap-1.5">
+                <MapPin className="w-3.5 h-3.5 text-[#6b2d8b]" />
+                Jebel Ali Industrial Area 1, Dubai, UAE
+              </span>
+              <a href="mailto:info@abhshipping.com" className="flex items-center gap-1.5 hover:text-[#6b2d8b] transition-colors">
+                <Mail className="w-3.5 h-3.5 text-[#6b2d8b]" />
+                info@abhshipping.com
+              </a>
+              <a href="tel:+971529818073" className="flex items-center gap-1.5 hover:text-[#6b2d8b] transition-colors">
+                <Phone className="w-3.5 h-3.5 text-[#6b2d8b]" />
+                +971 529818073
+              </a>
             </div>
-            <span className="font-display font-bold text-xl text-[#f0f2f5] group-hover:text-[#e8c84a] transition-colors">
-              ABH <span className="text-[#e8c84a]">Shipping</span>
-            </span>
-          </Link>
-
-          {/* Desktop nav */}
-          <nav className="hidden md:flex items-center gap-8">
-            {navLinks.map((link) => (
-              <Link
-                key={link.href}
-                href={link.href}
-                className="text-sm font-medium text-[#8892a4] hover:text-[#f0f2f5] transition-colors"
-              >
-                {link.label}
-              </Link>
-            ))}
-          </nav>
-
-          {/* CTA */}
-          <div className="hidden md:flex items-center gap-3">
-            <Link
-              href="/quote"
-              className="px-5 py-2.5 rounded-lg bg-[#e8c84a] text-[#0a0c10] text-sm font-semibold hover:bg-[#f0d46a] transition-colors"
-            >
-              Get a Quote
-            </Link>
+            <div className="flex items-center gap-3">
+              <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" className="text-gray-500 hover:text-[#6b2d8b] transition-colors"><Facebook className="w-3.5 h-3.5" /></a>
+              <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" className="text-gray-500 hover:text-[#6b2d8b] transition-colors"><Twitter className="w-3.5 h-3.5" /></a>
+              <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" className="text-gray-500 hover:text-[#6b2d8b] transition-colors"><Instagram className="w-3.5 h-3.5" /></a>
+              <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" className="text-gray-500 hover:text-[#6b2d8b] transition-colors"><Linkedin className="w-3.5 h-3.5" /></a>
+            </div>
           </div>
+        </div>
+      </div>
 
-          {/* Mobile toggle */}
-          <button
-            onClick={() => setIsOpen(!isOpen)}
-            className="md:hidden p-2 text-[#8892a4] hover:text-[#f0f2f5]"
-            aria-label="Toggle menu"
-          >
-            {isOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
-          </button>
+      {/* Main nav bar */}
+      <div
+        className={cn(
+          'transition-all duration-300 bg-white border-b border-gray-200',
+          scrolled && 'shadow-md',
+        )}
+      >
+        <div className="max-w-7xl mx-auto px-6 lg:px-8">
+          <div className="flex items-center justify-between h-16 lg:h-20">
+            {/* Logo */}
+            <Link href="/" className="flex items-center gap-2 shrink-0">
+              {/* ABH logo using CSS — purple oval + green circle + text */}
+              <div className="flex items-center gap-1.5">
+                <div className="relative w-10 h-10">
+                  <div className="absolute inset-0 rounded-full bg-[#6b2d8b] opacity-80" style={{ clipPath: 'ellipse(55% 70% at 50% 50%)' }} />
+                  <div className="absolute bottom-0 right-0 w-5 h-5 rounded-full bg-[#7ec322]" />
+                </div>
+                <div className="leading-tight">
+                  <div className="font-bold text-lg text-[#6b2d8b] leading-none">abh</div>
+                  <div className="text-[9px] text-gray-500 leading-none tracking-wide font-medium">International<br/>Shipping</div>
+                </div>
+              </div>
+            </Link>
+
+            {/* Desktop nav */}
+            <nav className="hidden lg:flex items-center gap-1">
+              {navLinks.map((link) => (
+                <Link
+                  key={link.href}
+                  href={link.href}
+                  className="text-sm font-medium text-gray-700 hover:text-[#6b2d8b] px-3 py-2 rounded transition-colors whitespace-nowrap"
+                >
+                  {link.label}
+                </Link>
+              ))}
+            </nav>
+
+            {/* Mobile toggle */}
+            <button
+              onClick={() => setIsOpen(!isOpen)}
+              className="lg:hidden p-2 text-gray-600 hover:text-[#6b2d8b]"
+              aria-label="Toggle menu"
+            >
+              {isOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
+            </button>
+          </div>
         </div>
       </div>
 
       {/* Mobile menu */}
       {isOpen && (
-        <div className="md:hidden bg-[#1c2230] border-t border-[#2a3347] px-6 py-4">
-          <nav className="flex flex-col gap-4">
+        <div className="lg:hidden bg-white border-t border-gray-200 px-6 py-4 shadow-lg">
+          <nav className="flex flex-col gap-1">
             {navLinks.map((link) => (
               <Link
                 key={link.href}
                 href={link.href}
-                className="text-[#f0f2f5] font-medium py-1"
+                className="text-gray-700 font-medium py-2.5 border-b border-gray-100 hover:text-[#6b2d8b] transition-colors"
                 onClick={() => setIsOpen(false)}
               >
                 {link.label}
               </Link>
             ))}
-            <Link
-              href="/quote"
-              className="mt-2 w-full text-center px-5 py-3 rounded-lg bg-[#e8c84a] text-[#0a0c10] font-semibold"
-              onClick={() => setIsOpen(false)}
-            >
-              Get a Quote
-            </Link>
+            <div className="pt-4 space-y-1 text-xs text-gray-500">
+              <div className="flex items-center gap-1.5"><Phone className="w-3.5 h-3.5" />+971 529818073</div>
+              <div className="flex items-center gap-1.5"><Mail className="w-3.5 h-3.5" />info@abhshipping.com</div>
+            </div>
           </nav>
         </div>
       )}
