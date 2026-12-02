@@ -1,15 +1,16 @@
 const stats = [
-  { value: '25+', label: 'Years Experience', description: 'Serving clients since 1999' },
-  { value: '150+', label: 'Countries Served', description: 'Global network coverage' },
-  { value: '50K+', label: 'Shipments Yearly', description: 'Successfully delivered' },
-  { value: '99.2%', label: 'On-Time Delivery', description: 'Industry-leading reliability' },
+  { value: '50+', label: 'Countries Connected', description: 'Global network coverage' },
+  { value: '200+', label: 'Logistics Partners', description: 'Worldwide agent network' },
+  { value: '10K+', label: 'Successful Shipments', description: 'Delivered worldwide' },
+  { value: '500+', label: 'Business Clients', description: 'Across all industries' },
+  { value: '25+', label: 'Years of Experience', description: 'In global logistics' },
 ]
 
 export function StatsSection() {
   return (
     <section className="bg-[#1c2230] border-y border-[#2a3347] py-16">
       <div className="max-w-7xl mx-auto px-6 lg:px-8">
-        <div className="grid grid-cols-2 lg:grid-cols-4 gap-8 lg:gap-12">
+        <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-8 lg:gap-10">
           {stats.map((stat) => (
             <div key={stat.label} className="text-center">
               <div className="font-display text-4xl lg:text-5xl font-extrabold text-[#e8c84a] mb-1">

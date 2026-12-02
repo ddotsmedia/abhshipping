@@ -43,19 +43,23 @@ export function HeroSection() {
           {/* Badge */}
           <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full border border-[#2a3347] bg-[#1c2230] text-sm text-[#8892a4] mb-8">
             <span className="w-2 h-2 rounded-full bg-[#3ddc84] animate-pulse" />
-            25+ years of global freight expertise
+            End-to-End Logistics Solutions
           </div>
 
           {/* Headline */}
           <h1 className="font-display text-5xl sm:text-6xl lg:text-7xl font-extrabold text-[#f0f2f5] leading-[1.05] mb-6">
-            Ship Anything,{' '}
-            <span className="text-[#e8c84a]">Anywhere</span>{' '}
-            in the World
+            From Pickup to{' '}
+            <span className="text-[#e8c84a]">Final Delivery</span>
+            {' '}— We Move It
           </h1>
 
-          <p className="text-lg text-[#8892a4] leading-relaxed mb-10 max-w-xl">
-            ABH Shipping delivers end-to-end freight solutions — air, sea, land, and customs
-            clearance — across 150+ countries with real-time cargo tracking.
+          <p className="text-lg text-[#8892a4] leading-relaxed mb-3 max-w-xl">
+            ABH International Shipping delivers end-to-end freight solutions — air, sea, land,
+            customs clearance, and warehousing — connecting businesses to global markets.
+          </p>
+
+          <p className="text-base text-[#e8c84a] font-medium mb-10">
+            From the UAE to the World.
           </p>
 
           {/* Tracking widget */}
@@ -81,17 +85,17 @@ export function HeroSection() {
           {/* CTAs */}
           <div className="flex flex-wrap gap-4">
             <Link
-              href="/quote"
+              href="/about"
               className="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-[#e8c84a] text-[#0a0c10] font-semibold hover:bg-[#f0d46a] transition-colors"
             >
-              Get Instant Quote
+              Explore More
               <ArrowRight className="w-4 h-4" />
             </Link>
             <Link
-              href="/services"
+              href="/contact"
               className="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl border border-[#2a3347] text-[#f0f2f5] font-semibold hover:border-[#e8c84a] hover:text-[#e8c84a] transition-colors"
             >
-              Our Services
+              Connect Now
             </Link>
           </div>
         </div>

@@ -6,11 +6,11 @@ import { Menu, X, Ship } from 'lucide-react'
 import { cn } from '@/lib/utils'
 
 const navLinks = [
+  { href: '/about', label: 'About Us' },
   { href: '/services', label: 'Services' },
-  { href: '/industries', label: 'Industries' },
-  { href: '/tracking', label: 'Track' },
-  { href: '/about', label: 'About' },
-  { href: '/contact', label: 'Contact' },
+  { href: '/blog', label: 'News & Blogs' },
+  { href: '/careers', label: 'Career' },
+  { href: '/contact', label: 'Contact Us' },
 ]
 
 export function Header() {

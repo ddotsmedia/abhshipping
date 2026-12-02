@@ -10,9 +10,12 @@ export const metadata: Metadata = {
 }
 
 const info = [
-  { icon: Phone, label: 'Phone', value: '+971 4 200 0000', href: 'tel:+97142000000' },
+  { icon: Phone, label: 'UAE Phone', value: '+971 52 981 8073', href: 'tel:+971529818073' },
+  { icon: Phone, label: 'UAE Landline', value: '+971 4 273 6422', href: 'tel:+97142736422' },
+  { icon: Phone, label: 'India Phone', value: '+91 73563 23289', href: 'tel:+917356323289' },
   { icon: Mail, label: 'Email', value: 'info@abhshipping.com', href: 'mailto:info@abhshipping.com' },
-  { icon: MapPin, label: 'Address', value: 'Dubai, United Arab Emirates', href: null },
+  { icon: MapPin, label: 'UAE Office', value: '2F, Five Star Warehouses, Jebel Ali Industrial Area-1, Dubai, UAE', href: null },
+  { icon: MapPin, label: 'India Office', value: 'ABH Business Center, HIM Building, Kappur, Palakkad District, Kerala, India', href: null },
   { icon: Clock, label: 'Hours', value: 'Sun–Thu 8am–6pm | 24/7 Support Line', href: null },
 ]
 

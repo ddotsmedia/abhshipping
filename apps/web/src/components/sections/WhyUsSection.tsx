@@ -1,64 +1,76 @@
-import { Shield, Clock, Globe2, Headphones } from 'lucide-react'
+import Link from 'next/link'
+import { ArrowRight, Route, Globe, Lock, Headphones } from 'lucide-react'
 
-const reasons = [
+const pillars = [
   {
-    icon: Globe2,
-    title: 'Global Network',
+    icon: Route,
+    title: 'End-to-End Coordination',
     description:
-      'Partnerships with 500+ agents and carriers worldwide ensuring competitive rates and reliable routes.',
+      'We manage every leg of your shipment — from collection to final delivery — with a single point of contact.',
   },
   {
-    icon: Clock,
-    title: 'Real-Time Tracking',
+    icon: Globe,
+    title: 'Air, Sea & Land Solutions',
     description:
-      'Track your cargo 24/7 with live status updates, estimated delivery times, and proactive notifications.',
+      'Multi-modal freight options on every major trade route, so you always have the right solution for your timeline and budget.',
   },
   {
-    icon: Shield,
-    title: 'Fully Insured',
+    icon: Lock,
+    title: 'Reliable & Secure Handling',
     description:
-      'Comprehensive cargo insurance options to protect your shipments against loss or damage in transit.',
+      'Your cargo is tracked, insured, and handled by trained professionals to the highest industry standards.',
   },
   {
     icon: Headphones,
-    title: '24/7 Support',
+    title: 'Dedicated Customer Support',
     description:
-      'Dedicated account managers and round-the-clock customer support in Arabic and English.',
+      'Our logistics team is available around the clock to answer questions and keep you informed at every stage.',
   },
 ]
 
 export function WhyUsSection() {
   return (
-    <section className="py-24 bg-[#0a0c10]">
+    <section className="py-24 bg-[#1c2230]">
       <div className="max-w-7xl mx-auto px-6 lg:px-8">
-        <div className="grid lg:grid-cols-2 gap-14 items-center">
-          <div>
-            <p className="text-sm font-semibold text-[#e8c84a] uppercase tracking-widest mb-3">
+        <div className="lg:grid lg:grid-cols-2 lg:gap-16 items-center">
+          {/* Left text */}
+          <div className="mb-12 lg:mb-0">
+            <p className="text-sm font-semibold text-[#e8c84a] uppercase tracking-widest mb-4">
               Why ABH
             </p>
-            <h2 className="font-display text-4xl lg:text-5xl font-extrabold text-[#f0f2f5] mb-6">
-              The Partner You Can Count On
+            <h2 className="font-display text-4xl lg:text-5xl font-extrabold text-[#f0f2f5] leading-tight mb-6">
+              More Than Shipping.{' '}
+              <span className="text-[#e8c84a]">A Logistics Partner</span> You Can Rely On.
             </h2>
-            <p className="text-[#8892a4] leading-relaxed">
-              Since 1999, ABH Shipping has been the trusted logistics partner for hundreds of UAE
-              businesses. We combine deep regional expertise with a global network to move your
-              cargo faster, safer, and smarter.
+            <p className="text-[#8892a4] leading-relaxed mb-8 max-w-lg">
+              ABH International Shipping connects businesses to global markets through freight
+              forwarding, transport, customs expertise, and warehousing — all under one roof.
             </p>
+            <Link
+              href="/about"
+              className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-[#e8c84a] text-[#0a0c10] font-semibold text-sm hover:bg-[#f0d46a] transition-colors"
+            >
+              Explore
+              <ArrowRight className="w-4 h-4" />
+            </Link>
           </div>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
-            {reasons.map((reason) => {
-              const Icon = reason.icon
+          {/* Right grid */}
+          <div className="grid sm:grid-cols-2 gap-5">
+            {pillars.map((pillar) => {
+              const Icon = pillar.icon
               return (
                 <div
-                  key={reason.title}
-                  className="p-6 rounded-2xl bg-[#1c2230] border border-[#2a3347]"
+                  key={pillar.title}
+                  className="p-6 rounded-2xl bg-[#252d3d] border border-[#2a3347]"
                 >
                   <div className="w-10 h-10 rounded-lg bg-[#e8c84a]/10 flex items-center justify-center mb-4">
                     <Icon className="w-5 h-5 text-[#e8c84a]" />
                   </div>
-                  <h3 className="font-display font-bold text-[#f0f2f5] mb-2">{reason.title}</h3>
-                  <p className="text-sm text-[#8892a4] leading-relaxed">{reason.description}</p>
+                  <h3 className="font-display font-bold text-[#f0f2f5] text-sm mb-2">
+                    {pillar.title}
+                  </h3>
+                  <p className="text-xs text-[#8892a4] leading-relaxed">{pillar.description}</p>
                 </div>
               )
             })}

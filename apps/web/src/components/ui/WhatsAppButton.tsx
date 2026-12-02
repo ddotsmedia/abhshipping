@@ -13,7 +13,7 @@ export function WhatsAppButton() {
     return () => { clearTimeout(timer); clearTimeout(tooltipTimer) }
   }, [])
 
-  const phone = '971000000000' // replace with real WhatsApp business number
+  const phone = '971529818073'
   const message = encodeURIComponent('Hello, I need help with a freight enquiry.')
   const href = `https://wa.me/${phone}?text=${message}`
 
