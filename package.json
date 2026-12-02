@@ -12,9 +12,9 @@
     "db:studio": "cd apps/web && pnpm prisma studio"
   },
   "devDependencies": {
-    "prettier": "3.10.1",
+    "prettier": "3.4.2",
     "turbo": "2.11.13",
-    "typescript": "5.8.3"
+    "typescript": "5.7.2"
   },
   "packageManager": "pnpm@9.0.0",
   "engines": {
