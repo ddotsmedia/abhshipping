@@ -26,7 +26,7 @@ const faqs = [
       },
       {
         q: 'Can you handle dangerous goods (DG)?',
-        a: 'Yes. We handle IATA and IMDG classified dangerous goods for both air and sea freight. Our team is trained in DG documentation (Shipper's Declaration, MSDS), labelling, and regulatory compliance. Contact us with the UN number and class before booking.',
+        a: "Yes. We handle IATA and IMDG classified dangerous goods for both air and sea freight. Our team is trained in DG documentation (Shipper's Declaration, MSDS), labelling, and regulatory compliance. Contact us with the UN number and class before booking.",
       },
     ],
   },
