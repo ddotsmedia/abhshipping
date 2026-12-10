@@ -177,6 +177,11 @@ jobs:
             cd /opt/abh
             MAXB=419430400
 
+            # isolate registry credentials: never touch root's global ~/.docker/config.json
+            export DOCKER_CONFIG=/opt/abh/.docker
+            mkdir -p "$DOCKER_CONFIG"; chmod 700 "$DOCKER_CONFIG"
+            trap 'docker logout ghcr.io >/dev/null 2>&1 || true' EXIT
+
             # 0. server must be set up first (compose + .env from Phase C); never create them here
             [ -f docker-compose.yml ] && [ -f .env ] && grep -q '^POSTGRES_PASSWORD=' .env \
               || { echo "ABORT: /opt/abh not set up (missing docker-compose.yml or .env secrets)"; exit 1; }
