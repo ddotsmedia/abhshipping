@@ -14,7 +14,7 @@ docker ps --format '{{.Ports}}' | grep -q ":${PORT}->" && { echo "ABORT port $PO
 nginx -t
 
 mkdir -p "$APP_DIR"
-cp "$SRC/../docker-compose.yml" "$APP_DIR/docker-compose.yml"
+[ "$(realpath "$SRC/../docker-compose.yml")" = "$(realpath "$APP_DIR/docker-compose.yml")" ] || cp "$SRC/../docker-compose.yml" "$APP_DIR/docker-compose.yml"
 
 if [ ! -f "$APP_DIR/.env" ]; then
   umask 077
