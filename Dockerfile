@@ -22,6 +22,9 @@ RUN pnpm --filter=@abhshipping/web exec prisma generate
 
 ENV NEXT_TELEMETRY_DISABLED=1
 ENV SKIP_ENV_VALIDATION=1
+# public site URL baked at build (sitemap/robots/OG). Change here when the domain changes.
+ARG NEXT_PUBLIC_APP_URL=https://abh.best
+ENV NEXT_PUBLIC_APP_URL=$NEXT_PUBLIC_APP_URL
 
 RUN pnpm build --filter=@abhshipping/web
 

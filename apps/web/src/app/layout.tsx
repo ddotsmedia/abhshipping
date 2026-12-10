@@ -37,7 +37,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: 'website',
     locale: 'en_AE',
-    url: 'https://abhshipping.com',
+    url: process.env.NEXT_PUBLIC_APP_URL ?? 'https://abh.best',
     siteName: 'ABH Shipping',
     title: 'ABH Shipping — Global Freight & Logistics',
     description: 'Reliable freight forwarding across 150+ countries from UAE.',
