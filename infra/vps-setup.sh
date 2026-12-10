@@ -1,46 +1,37 @@
 #!/bin/bash
-# Run once on VPS as root to set up abhshipping deployment target
+# Run ON the VPS by Claude Code (read the header, never blind-run). Scope: abhshipping only.
+# Usage: bash vps-setup.sh <domain> <web_port>      e.g. new.abhshipping.com 3301
 set -euo pipefail
+DOMAIN="${1:?domain}"; PORT="${2:?port}"
+APP_DIR="/opt/abh"
+SRC="$(cd "$(dirname "$0")" && pwd)"
 
-DOMAIN="abhshipping.com"
-APP_DIR="/opt/abhshipping"
-DEPLOY_USER="deploy"
-
-echo "==> Creating deploy user"
-id "$DEPLOY_USER" &>/dev/null || useradd -m -s /bin/bash "$DEPLOY_USER"
-usermod -aG docker "$DEPLOY_USER" 2>/dev/null || true
-
-echo "==> Creating app directory"
-mkdir -p "$APP_DIR"
-chown "$DEPLOY_USER:$DEPLOY_USER" "$APP_DIR"
-
-echo "==> Copying docker-compose + nginx config"
-cp "$(dirname "$0")/../docker-compose.yml" "$APP_DIR/"
-cp "$(dirname "$0")/nginx/abhshipping.conf" /etc/nginx/sites-available/"$DOMAIN"
-ln -sf /etc/nginx/sites-available/"$DOMAIN" /etc/nginx/sites-enabled/"$DOMAIN"
-
-echo "==> Create .env on VPS at $APP_DIR/.env — fill in secrets before continuing"
-cat > "$APP_DIR/.env.template" <<'ENV'
-POSTGRES_PASSWORD=CHANGE_ME
-AUTH_SECRET=CHANGE_ME_32_CHARS
-AUTH_URL=https://abhshipping.com
-RESEND_API_KEY=re_CHANGE_ME
-QUOTE_RECIPIENT_EMAIL=quotes@abhshipping.com
-WEB_IMAGE=ghcr.io/ddotsmedia/abhshipping:latest
-ENV
-
-echo "==> Testing nginx config"
+# gates: abort, never fix, never clean
+FREE_GB=$(df --output=avail -BG / | tail -1 | tr -dc 0-9); [ "$FREE_GB" -ge 15 ] || { echo "ABORT disk"; exit 1; }
+ss -ltn | awk '{print $4}' | grep -q ":${PORT}\$" && { echo "ABORT port $PORT busy"; exit 1; }
+grep -rqs "127.0.0.1:${PORT}\b" /etc/nginx/ && { echo "ABORT port $PORT referenced in nginx"; exit 1; }
+docker ps --format '{{.Ports}}' | grep -q ":${PORT}->" && { echo "ABORT port $PORT used by docker"; exit 1; }
 nginx -t
 
-echo "==> Obtaining SSL cert (requires domain DNS to point here)"
-certbot --nginx -d "$DOMAIN" -d "www.$DOMAIN" --non-interactive --agree-tos -m admin@"$DOMAIN"
+mkdir -p "$APP_DIR"
+cp "$SRC/../docker-compose.yml" "$APP_DIR/docker-compose.yml"
 
-echo "==> Reloading nginx"
-systemctl reload nginx
+if [ ! -f "$APP_DIR/.env" ]; then
+  umask 077
+  cat > "$APP_DIR/.env" <<ENV
+POSTGRES_PASSWORD=$(openssl rand -hex 24)
+AUTH_SECRET=$(openssl rand -base64 32)
+AUTH_URL=https://${DOMAIN}
+RESEND_API_KEY=
+QUOTE_RECIPIENT_EMAIL=info@abhshipping.com
+WEB_PORT=${PORT}
+WEB_IMAGE=ghcr.io/ddotsmedia/abhshipping:latest
+ENV
+fi
 
-echo ""
-echo "DONE. Next steps:"
-echo "1. cp $APP_DIR/.env.template $APP_DIR/.env"
-echo "2. Edit $APP_DIR/.env with real values"
-echo "3. Add GitHub Secrets (see README.md)"
-echo "4. Push to main — GitHub Actions deploys automatically"
+CONF=/etc/nginx/sites-available/abh-${DOMAIN}
+[ -e "$CONF" ] && { echo "ABORT vhost exists: $CONF"; exit 1; }
+TPL="$SRC/nginx/abhshipping-staging.conf"; [ "$DOMAIN" = "abhshipping.com" ] && TPL="$SRC/nginx/abhshipping.conf"
+sed -e "s/__WEB_PORT__/${PORT}/g" "$TPL" > "$CONF"
+echo "vhost written: $CONF (not enabled yet; HTTPS block needs the cert first)"
+echo "NEXT (Claude Code): certbot certonly --webroot or --nginx for ${DOMAIN}; ln -s into sites-enabled; nginx -t; ONLY if ok: systemctl reload nginx"

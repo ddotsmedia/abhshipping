@@ -1,5 +1,6 @@
 ## ── Stage 1: base ─────────────────────────────────────────────────────────────
 FROM node:22.11-alpine AS base
+RUN apk add --no-cache openssl
 RUN corepack enable && corepack prepare pnpm@9.14.2 --activate
 WORKDIR /app
 
@@ -26,6 +27,7 @@ RUN pnpm build --filter=@abhshipping/web
 
 ## ── Stage 4: runner ───────────────────────────────────────────────────────────
 FROM node:22.11-alpine AS runner
+RUN apk add --no-cache openssl
 WORKDIR /app
 
 ENV NODE_ENV=production
@@ -45,3 +47,10 @@ ENV PORT=3000
 ENV HOSTNAME="0.0.0.0"
 
 CMD ["node", "apps/web/server.js"]
+
+## ── Stage 5: migrate (small image: prisma CLI + migrations only) ──────────────
+FROM node:22.11-alpine AS migrate
+RUN apk add --no-cache openssl && npm i -g prisma@6.1.0 && npm cache clean --force
+WORKDIR /app
+COPY apps/web/prisma ./prisma
+CMD ["prisma", "migrate", "deploy", "--schema=./prisma/schema.prisma"]

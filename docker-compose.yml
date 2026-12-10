@@ -1,37 +1,55 @@
+name: abh
+
 services:
   postgres:
     image: postgres:17-alpine
+    container_name: abh-db
     restart: unless-stopped
+    mem_limit: 192m
     environment:
       POSTGRES_USER: postgres
-      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-localpassword}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?set POSTGRES_PASSWORD in .env}
       POSTGRES_DB: abhshipping
     volumes:
       - postgres_data:/var/lib/postgresql/data
-    ports:
-      - "5432:5432"
+    networks: [abh_net]
     healthcheck:
       test: ["CMD-SHELL", "pg_isready -U postgres -d abhshipping"]
       interval: 10s
       timeout: 5s
       retries: 5
+    logging:
+      driver: json-file
+      options: { max-size: "10m", max-file: "3" }
 
   web:
     image: ${WEB_IMAGE:-ghcr.io/ddotsmedia/abhshipping:latest}
+    container_name: abh-web
     restart: unless-stopped
+    mem_limit: 384m
     depends_on:
       postgres:
         condition: service_healthy
     environment:
-      DATABASE_URL: postgresql://postgres:${POSTGRES_PASSWORD:-localpassword}@postgres:5432/abhshipping
-      AUTH_SECRET: ${AUTH_SECRET}
+      DATABASE_URL: postgresql://postgres:${POSTGRES_PASSWORD}@postgres:5432/abhshipping
+      AUTH_SECRET: ${AUTH_SECRET:?set AUTH_SECRET in .env}
       AUTH_URL: ${AUTH_URL:-http://localhost:3000}
-      RESEND_API_KEY: ${RESEND_API_KEY}
-      QUOTE_RECIPIENT_EMAIL: ${QUOTE_RECIPIENT_EMAIL}
+      NEXT_PUBLIC_APP_URL: ${AUTH_URL:-http://localhost:3000}
+      RESEND_API_KEY: ${RESEND_API_KEY:-}
+      QUOTE_RECIPIENT_EMAIL: ${QUOTE_RECIPIENT_EMAIL:-}
       AFTERSHIP_API_KEY: ${AFTERSHIP_API_KEY:-}
       NODE_ENV: production
     ports:
-      - "3000:3000"
+      - "127.0.0.1:${WEB_PORT:-3301}:3000"
+    networks: [abh_net]
+    logging:
+      driver: json-file
+      options: { max-size: "10m", max-file: "3" }
+
+networks:
+  abh_net:
+    name: abh_net
 
 volumes:
   postgres_data:
+    name: abh_postgres_data

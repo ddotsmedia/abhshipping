@@ -1,0 +1,12 @@
+node_modules
+**/node_modules
+.next
+**/.next
+.git
+.github
+.turbo
+**/*.tsbuildinfo
+*.md
+infra
+.env*
+coverage
