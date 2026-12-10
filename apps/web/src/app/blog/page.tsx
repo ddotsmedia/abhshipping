@@ -79,8 +79,8 @@ export default function BlogPage() {
         {/* Hero */}
         <section className="bg-[#ffffff] py-20 px-6 lg:px-8">
           <div className="max-w-7xl mx-auto">
-            <p className="text-[#6b2d8b] font-semibold text-sm uppercase tracking-widest mb-4">News & Insights</p>
-            <h1 className="font-display font-black text-4xl lg:text-5xl text-[#1a1a1a] mb-6 max-w-2xl">
+            <p className="text-[#5f2065] font-semibold text-sm uppercase tracking-widest mb-4">News & Insights</p>
+            <h1 className="font-display font-black text-4xl lg:text-5xl text-[#464646] mb-6 max-w-2xl">
               Logistics Intelligence from the UAE
             </h1>
             <p className="text-[#555555] text-lg max-w-xl leading-relaxed">
@@ -90,12 +90,12 @@ export default function BlogPage() {
         </section>
 
         {/* Categories */}
-        <section className="bg-[#ffffff] border-b border-[#e0e0e6] px-6 lg:px-8 pb-6">
+        <section className="bg-[#ffffff] border-b border-[#e6dfe8] px-6 lg:px-8 pb-6">
           <div className="max-w-7xl mx-auto flex gap-2 flex-wrap">
             {categories.map((cat) => (
               <button
                 key={cat}
-                className={`px-4 py-1.5 rounded-full text-sm font-medium transition-colors ${cat === 'All' ? 'bg-[#5cb85c] text-[#ffffff]' : 'text-[#555555] border border-[#e0e0e6] hover:border-[#6b2d8b] hover:text-[#6b2d8b]'}`}
+                className={`px-4 py-1.5 rounded-full text-sm font-medium transition-colors ${cat === 'All' ? 'bg-[#7ab91f] text-[#ffffff]' : 'text-[#555555] border border-[#e6dfe8] hover:border-[#5f2065] hover:text-[#5f2065]'}`}
               >
                 {cat}
               </button>
@@ -111,15 +111,15 @@ export default function BlogPage() {
                 <Link
                   key={post.slug}
                   href={`/blog/${post.slug}`}
-                  className="group p-8 rounded-2xl bg-[#f5f5f7] border border-[#e0e0e6] hover:border-[#6b2d8b]/40 transition-colors flex flex-col"
+                  className="group p-8 rounded-2xl bg-[#f4f1f5] border border-[#e6dfe8] hover:border-[#5f2065]/40 transition-colors flex flex-col"
                 >
                   <div className="flex items-center gap-2 mb-4">
-                    <span className="text-xs font-semibold text-[#6b2d8b] bg-[#5cb85c]/10 px-2.5 py-1 rounded-full flex items-center gap-1.5">
+                    <span className="text-xs font-semibold text-[#5f2065] bg-[#7ab91f]/10 px-2.5 py-1 rounded-full flex items-center gap-1.5">
                       <Tag className="w-3 h-3" />{post.category}
                     </span>
-                    <span className="text-xs text-[#555555] bg-[#e0e0e6] px-2.5 py-1 rounded-full">Featured</span>
+                    <span className="text-xs text-[#555555] bg-[#e6dfe8] px-2.5 py-1 rounded-full">Featured</span>
                   </div>
-                  <h2 className="font-display font-bold text-xl text-[#1a1a1a] mb-3 group-hover:text-[#6b2d8b] transition-colors leading-snug">
+                  <h2 className="font-display font-bold text-xl text-[#464646] mb-3 group-hover:text-[#5f2065] transition-colors leading-snug">
                     {post.title}
                   </h2>
                   <p className="text-sm text-[#555555] leading-relaxed flex-1 mb-5">{post.excerpt}</p>
@@ -128,7 +128,7 @@ export default function BlogPage() {
                       <span className="flex items-center gap-1.5"><Calendar className="w-3.5 h-3.5" />{post.date}</span>
                       <span className="flex items-center gap-1.5"><Clock className="w-3.5 h-3.5" />{post.readTime}</span>
                     </div>
-                    <ArrowRight className="w-4 h-4 text-[#6b2d8b] group-hover:translate-x-1 transition-transform" />
+                    <ArrowRight className="w-4 h-4 text-[#5f2065] group-hover:translate-x-1 transition-transform" />
                   </div>
                 </Link>
               ))}
@@ -140,13 +140,13 @@ export default function BlogPage() {
                 <Link
                   key={post.slug}
                   href={`/blog/${post.slug}`}
-                  className="group flex flex-col sm:flex-row gap-5 p-6 rounded-2xl bg-[#f5f5f7] border border-[#e0e0e6] hover:border-[#6b2d8b]/40 transition-colors"
+                  className="group flex flex-col sm:flex-row gap-5 p-6 rounded-2xl bg-[#f4f1f5] border border-[#e6dfe8] hover:border-[#5f2065]/40 transition-colors"
                 >
                   <div className="flex-1">
-                    <span className="text-xs font-semibold text-[#6b2d8b] bg-[#5cb85c]/10 px-2.5 py-1 rounded-full inline-flex items-center gap-1.5 mb-3">
+                    <span className="text-xs font-semibold text-[#5f2065] bg-[#7ab91f]/10 px-2.5 py-1 rounded-full inline-flex items-center gap-1.5 mb-3">
                       <Tag className="w-3 h-3" />{post.category}
                     </span>
-                    <h2 className="font-display font-bold text-lg text-[#1a1a1a] mb-2 group-hover:text-[#6b2d8b] transition-colors leading-snug">
+                    <h2 className="font-display font-bold text-lg text-[#464646] mb-2 group-hover:text-[#5f2065] transition-colors leading-snug">
                       {post.title}
                     </h2>
                     <p className="text-sm text-[#555555] leading-relaxed line-clamp-2">{post.excerpt}</p>
@@ -156,7 +156,7 @@ export default function BlogPage() {
                       <div className="flex items-center gap-1.5 sm:justify-end"><Calendar className="w-3.5 h-3.5" />{post.date}</div>
                       <div className="flex items-center gap-1.5 sm:justify-end"><Clock className="w-3.5 h-3.5" />{post.readTime}</div>
                     </div>
-                    <ArrowRight className="w-4 h-4 text-[#6b2d8b] group-hover:translate-x-1 transition-transform" />
+                    <ArrowRight className="w-4 h-4 text-[#5f2065] group-hover:translate-x-1 transition-transform" />
                   </div>
                 </Link>
               ))}

@@ -5,15 +5,15 @@
   --color-bg: #ffffff;
   --color-surface: #f8f8fb;
   --color-surface-2: #f0f0f5;
-  --color-purple: #6b2d8b;
-  --color-purple-dark: #551f70;
-  --color-purple-light: #8b4dab;
-  --color-green: #5cb85c;
-  --color-green-dark: #4cae4c;
-  --color-green-light: #96d93a;
-  --color-accent: #5cb85c;
-  --color-accent-hover: #4cae4c;
-  --color-fg: #1a1a2e;
+  --color-purple: #5f2065;
+  --color-purple-dark: #21162a;
+  --color-purple-light: #7a3a82;
+  --color-green: #7ab91f;
+  --color-green-dark: #6aa31a;
+  --color-green-light: #96d525;
+  --color-accent: #7ab91f;
+  --color-accent-hover: #6aa31a;
+  --color-fg: #464646;
   --color-fg-muted: #666680;
   --color-border: #e2e2ea;
   --color-red: #e53e3e;
@@ -51,7 +51,7 @@
   }
 
   ::selection {
-    background-color: rgba(232, 200, 74, 0.25);
+    background-color: rgba(122, 185, 31, 0.25);
   }
 
   :focus-visible {

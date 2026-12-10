@@ -14,14 +14,14 @@ export default function TermsPage() {
       <main className="pt-24">
         <section className="bg-[#ffffff] py-20 px-6 lg:px-8">
           <div className="max-w-3xl mx-auto">
-            <p className="text-[#6b2d8b] text-sm font-semibold uppercase tracking-widest mb-4">Legal</p>
-            <h1 className="font-display font-black text-4xl text-[#1a1a1a] mb-4">Terms of Service</h1>
+            <p className="text-[#5f2065] text-sm font-semibold uppercase tracking-widest mb-4">Legal</p>
+            <h1 className="font-display font-black text-4xl text-[#464646] mb-4">Terms of Service</h1>
             <p className="text-[#555555]">Last updated: 1 November 2024</p>
           </div>
         </section>
 
         <section className="py-16 px-6 lg:px-8 bg-[#ffffff]">
-          <div className="max-w-3xl mx-auto prose prose-invert prose-sm prose-headings:font-display prose-headings:text-[#1a1a1a] prose-p:text-[#555555] prose-li:text-[#555555] prose-a:text-[#6b2d8b]">
+          <div className="max-w-3xl mx-auto prose prose-invert prose-sm prose-headings:font-display prose-headings:text-[#464646] prose-p:text-[#555555] prose-li:text-[#555555] prose-a:text-[#5f2065]">
             <h2>1. Acceptance of Terms</h2>
             <p>By using the services of ABH Shipping LLC ("ABH", "we", "us") or by accessing our website at abhshipping.com, you agree to be bound by these Terms of Service and our Privacy Policy. If you do not agree, please do not use our services.</p>
 

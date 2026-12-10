@@ -30,17 +30,17 @@ const pillars = [
 
 export function WhyUsSection() {
   return (
-    <section className="py-24 bg-[#f5f5f7]">
+    <section className="py-24 bg-[#f4f1f5]">
       <div className="max-w-7xl mx-auto px-6 lg:px-8">
         <div className="lg:grid lg:grid-cols-2 lg:gap-16 items-center">
           {/* Left text */}
           <div className="mb-12 lg:mb-0">
-            <p className="text-sm font-semibold text-[#6b2d8b] uppercase tracking-widest mb-4">
+            <p className="text-sm font-semibold text-[#5f2065] uppercase tracking-widest mb-4">
               Why ABH
             </p>
-            <h2 className="font-display text-4xl lg:text-5xl font-extrabold text-[#1a1a1a] leading-tight mb-6">
+            <h2 className="font-display text-4xl lg:text-5xl font-extrabold text-[#464646] leading-tight mb-6">
               More Than Shipping.{' '}
-              <span className="text-[#6b2d8b]">A Logistics Partner</span> You Can Rely On.
+              <span className="text-[#5f2065]">A Logistics Partner</span> You Can Rely On.
             </h2>
             <p className="text-[#555555] leading-relaxed mb-8 max-w-lg">
               ABH International Shipping connects businesses to global markets through freight
@@ -48,7 +48,7 @@ export function WhyUsSection() {
             </p>
             <Link
               href="/about"
-              className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-[#5cb85c] text-[#ffffff] font-semibold text-sm hover:bg-[#4cae4c] transition-colors"
+              className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-[#7ab91f] text-[#ffffff] font-semibold text-sm hover:bg-[#6aa31a] transition-colors"
             >
               Explore
               <ArrowRight className="w-4 h-4" />
@@ -62,12 +62,12 @@ export function WhyUsSection() {
               return (
                 <div
                   key={pillar.title}
-                  className="p-6 rounded-2xl bg-[#ebebef] border border-[#e0e0e6]"
+                  className="p-6 rounded-2xl bg-[#ece6ee] border border-[#e6dfe8]"
                 >
-                  <div className="w-10 h-10 rounded-lg bg-[#5cb85c]/10 flex items-center justify-center mb-4">
-                    <Icon className="w-5 h-5 text-[#6b2d8b]" />
+                  <div className="w-10 h-10 rounded-lg bg-[#7ab91f]/10 flex items-center justify-center mb-4">
+                    <Icon className="w-5 h-5 text-[#5f2065]" />
                   </div>
-                  <h3 className="font-display font-bold text-[#1a1a1a] text-sm mb-2">
+                  <h3 className="font-display font-bold text-[#464646] text-sm mb-2">
                     {pillar.title}
                   </h3>
                   <p className="text-xs text-[#555555] leading-relaxed">{pillar.description}</p>

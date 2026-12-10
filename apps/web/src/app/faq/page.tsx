@@ -95,16 +95,16 @@ const faqs = [
 function FaqItem({ q, a }: { q: string; a: string }) {
   const [open, setOpen] = useState(false)
   return (
-    <div className="border border-[#e0e0e6] rounded-xl overflow-hidden">
+    <div className="border border-[#e6dfe8] rounded-xl overflow-hidden">
       <button
         onClick={() => setOpen(!open)}
-        className="w-full text-left px-6 py-5 flex items-start justify-between gap-4 hover:bg-[#f5f5f7]/50 transition-colors"
+        className="w-full text-left px-6 py-5 flex items-start justify-between gap-4 hover:bg-[#f4f1f5]/50 transition-colors"
       >
-        <span className="font-semibold text-[#1a1a1a] text-sm leading-relaxed">{q}</span>
+        <span className="font-semibold text-[#464646] text-sm leading-relaxed">{q}</span>
         <ChevronDown className={cn('w-5 h-5 text-[#555555] shrink-0 mt-0.5 transition-transform', open && 'rotate-180')} />
       </button>
       {open && (
-        <div className="px-6 pb-6 text-sm text-[#555555] leading-relaxed border-t border-[#e0e0e6] pt-4">
+        <div className="px-6 pb-6 text-sm text-[#555555] leading-relaxed border-t border-[#e6dfe8] pt-4">
           {a}
         </div>
       )}
@@ -119,8 +119,8 @@ export default function FaqPage() {
       <main className="pt-24">
         <section className="bg-[#ffffff] py-20 px-6 lg:px-8">
           <div className="max-w-7xl mx-auto">
-            <p className="text-[#6b2d8b] font-semibold text-sm uppercase tracking-widest mb-4">FAQ</p>
-            <h1 className="font-display font-black text-4xl lg:text-5xl text-[#1a1a1a] mb-6 max-w-2xl">
+            <p className="text-[#5f2065] font-semibold text-sm uppercase tracking-widest mb-4">FAQ</p>
+            <h1 className="font-display font-black text-4xl lg:text-5xl text-[#464646] mb-6 max-w-2xl">
               Frequently Asked Questions
             </h1>
             <p className="text-[#555555] text-lg max-w-xl leading-relaxed">
@@ -133,7 +133,7 @@ export default function FaqPage() {
           <div className="max-w-4xl mx-auto space-y-12">
             {faqs.map((section) => (
               <div key={section.category}>
-                <h2 className="font-display font-bold text-lg text-[#6b2d8b] mb-5 uppercase tracking-widest text-sm">
+                <h2 className="font-display font-bold text-lg text-[#5f2065] mb-5 uppercase tracking-widest text-sm">
                   {section.category}
                 </h2>
                 <div className="space-y-3">
@@ -144,12 +144,12 @@ export default function FaqPage() {
               </div>
             ))}
 
-            <div className="p-8 rounded-2xl bg-[#f5f5f7] border border-[#e0e0e6] text-center">
-              <h3 className="font-display font-bold text-xl text-[#1a1a1a] mb-3">Still have questions?</h3>
+            <div className="p-8 rounded-2xl bg-[#f4f1f5] border border-[#e6dfe8] text-center">
+              <h3 className="font-display font-bold text-xl text-[#464646] mb-3">Still have questions?</h3>
               <p className="text-[#555555] mb-6">Our team is available 24/7 to assist with any logistics enquiry.</p>
               <Link
                 href="/contact"
-                className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-[#5cb85c] text-[#ffffff] font-semibold text-sm hover:bg-[#4cae4c] transition-colors"
+                className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-[#7ab91f] text-[#ffffff] font-semibold text-sm hover:bg-[#6aa31a] transition-colors"
               >
                 Contact Us
               </Link>

@@ -5,7 +5,7 @@ export function CtaSection() {
   return (
     <>
       {/* Band 1 — purple */}
-      <section className="py-20 bg-[#6b2d8b]">
+      <section className="py-20 bg-[#5f2065]">
         <div className="max-w-7xl mx-auto px-6 lg:px-8 text-center">
           <h2 className="font-display text-4xl lg:text-5xl font-extrabold text-white mb-4">
             Move With Confidence
@@ -15,7 +15,7 @@ export function CtaSection() {
           </p>
           <Link
             href="/contact"
-            className="inline-flex items-center gap-2 px-8 py-4 rounded-xl bg-[#5cb85c] text-white font-semibold hover:bg-[#4cae4c] transition-colors"
+            className="inline-flex items-center gap-2 px-8 py-4 rounded-xl bg-[#7ab91f] text-white font-semibold hover:bg-[#6aa31a] transition-colors"
           >
             Contact Us
             <ArrowRight className="w-4 h-4" />
@@ -27,12 +27,12 @@ export function CtaSection() {
       <section className="py-20 bg-white">
         <div className="max-w-7xl mx-auto px-6 lg:px-8">
           <div className="text-center mb-12">
-            <p className="text-sm font-semibold text-[#6b2d8b] uppercase tracking-widest mb-3">
+            <p className="text-sm font-semibold text-[#5f2065] uppercase tracking-widest mb-3">
               Keep Your Cargo Moving
             </p>
-            <h2 className="font-display text-4xl font-extrabold text-[#1a1a1a]">
+            <h2 className="font-display text-4xl font-extrabold text-[#464646]">
               Reliable Logistics Support,{' '}
-              <span className="text-[#6b2d8b]">From Pickup to Final Delivery</span>
+              <span className="text-[#5f2065]">From Pickup to Final Delivery</span>
             </h2>
           </div>
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4 mb-14">
@@ -46,31 +46,31 @@ export function CtaSection() {
             ].map((cap) => (
               <div
                 key={cap}
-                className="flex items-center gap-3 px-5 py-4 rounded-xl bg-[#f5f5f7] border border-[#e0e0e6]"
+                className="flex items-center gap-3 px-5 py-4 rounded-xl bg-[#f4f1f5] border border-[#e6dfe8]"
               >
-                <span className="w-2 h-2 rounded-full bg-[#5cb85c] shrink-0" />
-                <span className="text-[#1a1a1a] text-sm font-medium">{cap}</span>
+                <span className="w-2 h-2 rounded-full bg-[#7ab91f] shrink-0" />
+                <span className="text-[#464646] text-sm font-medium">{cap}</span>
               </div>
             ))}
           </div>
 
           {/* Band 2 */}
-          <div className="rounded-2xl bg-[#f5f5f7] border border-[#e0e0e6] p-10 text-center">
-            <h3 className="font-display text-3xl font-extrabold text-[#1a1a1a] mb-3">
+          <div className="rounded-2xl bg-[#f4f1f5] border border-[#e6dfe8] p-10 text-center">
+            <h3 className="font-display text-3xl font-extrabold text-[#464646] mb-3">
               Need a Shipping Solution?
             </h3>
             <p className="text-[#555555] mb-8">Talk to Our Logistics Team</p>
             <div className="flex flex-wrap justify-center gap-4">
               <a
                 href="tel:+971529818073"
-                className="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-[#ebebef] border border-[#e0e0e6] text-[#1a1a1a] font-semibold text-sm hover:border-[#6b2d8b] hover:text-[#6b2d8b] transition-colors"
+                className="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-[#ece6ee] border border-[#e6dfe8] text-[#464646] font-semibold text-sm hover:border-[#5f2065] hover:text-[#5f2065] transition-colors"
               >
                 <Phone className="w-4 h-4" />
                 +971 52 981 8073
               </a>
               <Link
                 href="/quote"
-                className="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-[#5cb85c] text-[#ffffff] font-semibold text-sm hover:bg-[#4cae4c] transition-colors"
+                className="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-[#7ab91f] text-[#ffffff] font-semibold text-sm hover:bg-[#6aa31a] transition-colors"
               >
                 Get A Quote
                 <ArrowRight className="w-4 h-4" />

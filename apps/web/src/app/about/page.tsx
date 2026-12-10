@@ -32,29 +32,29 @@ export default function AboutPage() {
       <main className="bg-[#ffffff]">
         {/* Hero */}
         <section className="pt-32 pb-20 px-6 lg:px-8 max-w-6xl mx-auto">
-          <p className="text-sm font-semibold text-[#6b2d8b] uppercase tracking-widest mb-3">Our Story</p>
-          <h1 className="font-display text-5xl lg:text-6xl font-extrabold text-[#1a1a1a] max-w-2xl">
+          <p className="text-sm font-semibold text-[#5f2065] uppercase tracking-widest mb-3">Our Story</p>
+          <h1 className="font-display text-5xl lg:text-6xl font-extrabold text-[#464646] max-w-2xl">
             Moving the World from Dubai Since 1999
           </h1>
           <p className="mt-6 text-[#555555] text-lg max-w-xl leading-relaxed">
             ABH Shipping was founded with a single mission: make international freight simple, transparent, and reliable for UAE businesses. Twenty-five years later, we're one of the region's most trusted freight forwarders.
           </p>
-          <Link href="/quote" className="mt-8 inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-[#5cb85c] text-[#ffffff] font-semibold hover:bg-[#4cae4c] transition-colors">
+          <Link href="/quote" className="mt-8 inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-[#7ab91f] text-[#ffffff] font-semibold hover:bg-[#6aa31a] transition-colors">
             Work with Us
           </Link>
         </section>
 
         {/* Values */}
-        <section className="py-20 bg-[#f5f5f7] border-y border-[#e0e0e6]">
+        <section className="py-20 bg-[#f4f1f5] border-y border-[#e6dfe8]">
           <div className="max-w-6xl mx-auto px-6 lg:px-8">
-            <h2 className="font-display text-3xl font-extrabold text-[#1a1a1a] mb-10 text-center">Our Values</h2>
+            <h2 className="font-display text-3xl font-extrabold text-[#464646] mb-10 text-center">Our Values</h2>
             <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
               {values.map(({ icon: Icon, title, description }) => (
-                <div key={title} className="p-6 rounded-2xl bg-[#ebebef] border border-[#e0e0e6]">
-                  <div className="w-10 h-10 rounded-lg bg-[#5cb85c]/10 flex items-center justify-center mb-4">
-                    <Icon className="w-5 h-5 text-[#6b2d8b]" />
+                <div key={title} className="p-6 rounded-2xl bg-[#ece6ee] border border-[#e6dfe8]">
+                  <div className="w-10 h-10 rounded-lg bg-[#7ab91f]/10 flex items-center justify-center mb-4">
+                    <Icon className="w-5 h-5 text-[#5f2065]" />
                   </div>
-                  <h3 className="font-display font-bold text-[#1a1a1a] mb-2">{title}</h3>
+                  <h3 className="font-display font-bold text-[#464646] mb-2">{title}</h3>
                   <p className="text-sm text-[#555555] leading-relaxed">{description}</p>
                 </div>
               ))}
@@ -64,15 +64,15 @@ export default function AboutPage() {
 
         {/* Timeline */}
         <section className="py-20 max-w-3xl mx-auto px-6 lg:px-8">
-          <h2 className="font-display text-3xl font-extrabold text-[#1a1a1a] mb-10 text-center">25 Years of Growth</h2>
-          <ol className="relative border-l border-[#e0e0e6] ml-4 space-y-8">
+          <h2 className="font-display text-3xl font-extrabold text-[#464646] mb-10 text-center">25 Years of Growth</h2>
+          <ol className="relative border-l border-[#e6dfe8] ml-4 space-y-8">
             {milestones.map(({ year, event }) => (
               <li key={year} className="ml-6">
-                <span className="absolute -left-2.5 w-5 h-5 rounded-full bg-[#5cb85c] flex items-center justify-center">
+                <span className="absolute -left-2.5 w-5 h-5 rounded-full bg-[#7ab91f] flex items-center justify-center">
                   <span className="w-2 h-2 rounded-full bg-[#ffffff]" />
                 </span>
-                <span className="text-xs font-bold text-[#6b2d8b] uppercase tracking-widest">{year}</span>
-                <p className="mt-1 text-[#1a1a1a] text-sm">{event}</p>
+                <span className="text-xs font-bold text-[#5f2065] uppercase tracking-widest">{year}</span>
+                <p className="mt-1 text-[#464646] text-sm">{event}</p>
               </li>
             ))}
           </ol>

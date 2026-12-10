@@ -51,10 +51,10 @@ export function IndustriesSection() {
     <section className="py-24 bg-[white]">
       <div className="max-w-7xl mx-auto px-6 lg:px-8">
         <div className="text-center mb-14">
-          <p className="text-sm font-semibold text-[#6b2d8b] uppercase tracking-widest mb-3">
+          <p className="text-sm font-semibold text-[#5f2065] uppercase tracking-widest mb-3">
             Industries
           </p>
-          <h2 className="font-display text-4xl lg:text-5xl font-extrabold text-[#1a1a1a]">
+          <h2 className="font-display text-4xl lg:text-5xl font-extrabold text-[#464646]">
             Industries We Serve
           </h2>
           <p className="mt-4 text-[#555555] max-w-lg mx-auto">
@@ -70,18 +70,18 @@ export function IndustriesSection() {
               <Link
                 key={industry.href}
                 href={industry.href}
-                className="group p-6 rounded-2xl bg-[#f5f5f7] border border-[#e0e0e6] hover:border-[#6b2d8b]/50 transition-all duration-300 hover:-translate-y-1"
+                className="group p-6 rounded-2xl bg-[#f4f1f5] border border-[#e6dfe8] hover:border-[#5f2065]/50 transition-all duration-300 hover:-translate-y-1"
               >
-                <div className="w-11 h-11 rounded-xl bg-[#ebebef] flex items-center justify-center mb-4 group-hover:bg-[#5cb85c]/10 transition-colors">
-                  <Icon className="w-5 h-5 text-[#6b2d8b]" />
+                <div className="w-11 h-11 rounded-xl bg-[#ece6ee] flex items-center justify-center mb-4 group-hover:bg-[#7ab91f]/10 transition-colors">
+                  <Icon className="w-5 h-5 text-[#5f2065]" />
                 </div>
-                <h3 className="font-display font-bold text-[#1a1a1a] mb-2 text-sm leading-snug">
+                <h3 className="font-display font-bold text-[#464646] mb-2 text-sm leading-snug">
                   {industry.title}
                 </h3>
                 <p className="text-xs text-[#555555] leading-relaxed mb-4">
                   {industry.description}
                 </p>
-                <div className="flex items-center gap-1 text-xs font-semibold text-[#6b2d8b] opacity-0 group-hover:opacity-100 transition-opacity">
+                <div className="flex items-center gap-1 text-xs font-semibold text-[#5f2065] opacity-0 group-hover:opacity-100 transition-opacity">
                   Learn more <ArrowRight className="w-3 h-3" />
                 </div>
               </Link>
@@ -92,7 +92,7 @@ export function IndustriesSection() {
         <div className="mt-10 text-center">
           <Link
             href="/industries"
-            className="inline-flex items-center gap-2 px-6 py-3 rounded-xl border border-[#e0e0e6] text-[#1a1a1a] font-semibold text-sm hover:border-[#6b2d8b] hover:text-[#6b2d8b] transition-colors"
+            className="inline-flex items-center gap-2 px-6 py-3 rounded-xl border border-[#e6dfe8] text-[#464646] font-semibold text-sm hover:border-[#5f2065] hover:text-[#5f2065] transition-colors"
           >
             View All Industries
             <ArrowRight className="w-4 h-4" />

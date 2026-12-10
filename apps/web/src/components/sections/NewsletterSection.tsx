@@ -18,12 +18,12 @@ export function NewsletterSection() {
   }
 
   return (
-    <section className="py-20 px-6 lg:px-8 bg-[#f8f4fc]">
+    <section className="py-20 px-6 lg:px-8 bg-[#f4f1f5]">
       <div className="max-w-2xl mx-auto text-center">
-        <div className="w-12 h-12 rounded-xl bg-[#5cb85c]/10 flex items-center justify-center mx-auto mb-6">
-          <Mail className="w-6 h-6 text-[#6b2d8b]" />
+        <div className="w-12 h-12 rounded-xl bg-[#7ab91f]/10 flex items-center justify-center mx-auto mb-6">
+          <Mail className="w-6 h-6 text-[#5f2065]" />
         </div>
-        <h2 className="font-display font-black text-3xl text-[#1a1a1a] mb-4">
+        <h2 className="font-display font-black text-3xl text-[#464646] mb-4">
           Stay Ahead of Logistics Trends
         </h2>
         <p className="text-[#555555] mb-8 leading-relaxed">
@@ -43,12 +43,12 @@ export function NewsletterSection() {
               value={email}
               onChange={e => setEmail(e.target.value)}
               placeholder="your@email.com"
-              className="flex-1 px-4 py-3 rounded-xl bg-[#f5f5f7] border border-[#e0e0e6] text-[#1a1a1a] placeholder:text-[#555555] focus:outline-none focus:border-[#6b2d8b] transition-colors text-sm"
+              className="flex-1 px-4 py-3 rounded-xl bg-[#f4f1f5] border border-[#e6dfe8] text-[#464646] placeholder:text-[#555555] focus:outline-none focus:border-[#5f2065] transition-colors text-sm"
             />
             <button
               type="submit"
               disabled={loading}
-              className="px-6 py-3 rounded-xl bg-[#5cb85c] text-[#ffffff] font-semibold text-sm hover:bg-[#4cae4c] disabled:opacity-60 transition-colors whitespace-nowrap"
+              className="px-6 py-3 rounded-xl bg-[#7ab91f] text-[#ffffff] font-semibold text-sm hover:bg-[#6aa31a] disabled:opacity-60 transition-colors whitespace-nowrap"
             >
               {loading ? 'Subscribing…' : 'Subscribe'}
             </button>

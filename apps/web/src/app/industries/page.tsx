@@ -68,9 +68,9 @@ export default function IndustriesPage() {
         {/* Hero */}
         <section className="bg-[#ffffff] py-20 px-6 lg:px-8">
           <div className="max-w-7xl mx-auto">
-            <p className="text-[#6b2d8b] font-semibold text-sm uppercase tracking-widest mb-4">Industries</p>
-            <h1 className="font-display font-black text-4xl lg:text-6xl text-[#1a1a1a] leading-tight mb-6 max-w-3xl">
-              Specialist Logistics for <span className="text-[#6b2d8b]">Every Sector</span>
+            <p className="text-[#5f2065] font-semibold text-sm uppercase tracking-widest mb-4">Industries</p>
+            <h1 className="font-display font-black text-4xl lg:text-6xl text-[#464646] leading-tight mb-6 max-w-3xl">
+              Specialist Logistics for <span className="text-[#5f2065]">Every Sector</span>
             </h1>
             <p className="text-[#555555] text-lg max-w-2xl leading-relaxed">
               General freight experience isn't enough. We've built dedicated teams with deep commodity knowledge for the industries that matter most to UAE trade.
@@ -85,33 +85,33 @@ export default function IndustriesPage() {
               const Icon = ind.icon
               const isEven = idx % 2 === 0
               return (
-                <div key={ind.slug} className="rounded-2xl bg-[#f5f5f7] border border-[#e0e0e6] overflow-hidden hover:border-[#6b2d8b]/30 transition-colors group">
+                <div key={ind.slug} className="rounded-2xl bg-[#f4f1f5] border border-[#e6dfe8] overflow-hidden hover:border-[#5f2065]/30 transition-colors group">
                   <div className={`flex flex-col lg:flex-row ${isEven ? '' : 'lg:flex-row-reverse'} gap-0`}>
                     {/* Info panel */}
                     <div className="flex-1 p-8 lg:p-10">
-                      <div className="w-12 h-12 rounded-xl bg-[#5cb85c]/10 flex items-center justify-center mb-5">
-                        <Icon className="w-6 h-6 text-[#6b2d8b]" />
+                      <div className="w-12 h-12 rounded-xl bg-[#7ab91f]/10 flex items-center justify-center mb-5">
+                        <Icon className="w-6 h-6 text-[#5f2065]" />
                       </div>
-                      <p className="text-xs font-semibold text-[#6b2d8b] uppercase tracking-widest mb-2">{ind.title}</p>
-                      <h2 className="font-display font-bold text-2xl text-[#1a1a1a] mb-4 group-hover:text-[#6b2d8b] transition-colors">
+                      <p className="text-xs font-semibold text-[#5f2065] uppercase tracking-widest mb-2">{ind.title}</p>
+                      <h2 className="font-display font-bold text-2xl text-[#464646] mb-4 group-hover:text-[#5f2065] transition-colors">
                         {ind.headline}
                       </h2>
                       <p className="text-sm text-[#555555] leading-relaxed mb-6">{ind.desc}</p>
                       <Link
                         href="/quote"
-                        className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-[#5cb85c] text-[#ffffff] font-semibold text-sm hover:bg-[#4cae4c] transition-colors"
+                        className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-[#7ab91f] text-[#ffffff] font-semibold text-sm hover:bg-[#6aa31a] transition-colors"
                       >
                         Get a Quote <ArrowRight className="w-4 h-4" />
                       </Link>
                     </div>
 
                     {/* Highlights panel */}
-                    <div className="lg:w-72 bg-[#ffffff]/50 border-t lg:border-t-0 border-l-0 lg:border-l border-[#e0e0e6] p-8 lg:p-10">
+                    <div className="lg:w-72 bg-[#ffffff]/50 border-t lg:border-t-0 border-l-0 lg:border-l border-[#e6dfe8] p-8 lg:p-10">
                       <p className="text-xs font-semibold text-[#555555] uppercase tracking-widest mb-4">Key Capabilities</p>
                       <ul className="space-y-3">
                         {ind.highlights.map((h) => (
-                          <li key={h} className="flex items-start gap-2.5 text-sm text-[#1a1a1a]">
-                            <span className="w-1.5 h-1.5 rounded-full bg-[#5cb85c] mt-2 shrink-0" />
+                          <li key={h} className="flex items-start gap-2.5 text-sm text-[#464646]">
+                            <span className="w-1.5 h-1.5 rounded-full bg-[#7ab91f] mt-2 shrink-0" />
                             {h}
                           </li>
                         ))}
@@ -125,10 +125,10 @@ export default function IndustriesPage() {
         </section>
 
         {/* CTA */}
-        <section className="py-20 px-6 lg:px-8 bg-[#f8f4fc]">
+        <section className="py-20 px-6 lg:px-8 bg-[#f4f1f5]">
           <div className="max-w-4xl mx-auto text-center">
-            <Ship className="w-12 h-12 text-[#6b2d8b] mx-auto mb-6" />
-            <h2 className="font-display font-black text-3xl lg:text-4xl text-[#1a1a1a] mb-5">
+            <Ship className="w-12 h-12 text-[#5f2065] mx-auto mb-6" />
+            <h2 className="font-display font-black text-3xl lg:text-4xl text-[#464646] mb-5">
               Don't see your industry?
             </h2>
             <p className="text-[#555555] text-lg mb-8 max-w-xl mx-auto">
@@ -136,7 +136,7 @@ export default function IndustriesPage() {
             </p>
             <Link
               href="/contact"
-              className="inline-flex items-center gap-2 px-8 py-4 rounded-xl bg-[#5cb85c] text-[#ffffff] font-bold text-base hover:bg-[#4cae4c] transition-colors"
+              className="inline-flex items-center gap-2 px-8 py-4 rounded-xl bg-[#7ab91f] text-[#ffffff] font-bold text-base hover:bg-[#6aa31a] transition-colors"
             >
               Talk to an Expert <ArrowRight className="w-5 h-5" />
             </Link>

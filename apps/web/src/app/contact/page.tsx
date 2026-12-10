@@ -26,8 +26,8 @@ export default function ContactPage() {
       <main className="min-h-screen bg-[#ffffff] pt-24 pb-20">
         <div className="max-w-6xl mx-auto px-6 lg:px-8">
           <div className="text-center mb-12">
-            <p className="text-sm font-semibold text-[#6b2d8b] uppercase tracking-widest mb-3">Get in Touch</p>
-            <h1 className="font-display text-4xl lg:text-5xl font-extrabold text-[#1a1a1a]">Contact Us</h1>
+            <p className="text-sm font-semibold text-[#5f2065] uppercase tracking-widest mb-3">Get in Touch</p>
+            <h1 className="font-display text-4xl lg:text-5xl font-extrabold text-[#464646]">Contact Us</h1>
             <p className="mt-4 text-[#555555]">Our logistics experts are ready to help with your shipping needs.</p>
           </div>
 
@@ -35,16 +35,16 @@ export default function ContactPage() {
             {/* Info */}
             <div className="lg:col-span-2 space-y-4">
               {info.map(({ icon: Icon, label, value, href }) => (
-                <div key={label} className="flex items-start gap-4 p-5 rounded-2xl bg-[#f5f5f7] border border-[#e0e0e6]">
-                  <div className="w-10 h-10 rounded-lg bg-[#5cb85c]/10 flex items-center justify-center shrink-0">
-                    <Icon className="w-5 h-5 text-[#6b2d8b]" />
+                <div key={label} className="flex items-start gap-4 p-5 rounded-2xl bg-[#f4f1f5] border border-[#e6dfe8]">
+                  <div className="w-10 h-10 rounded-lg bg-[#7ab91f]/10 flex items-center justify-center shrink-0">
+                    <Icon className="w-5 h-5 text-[#5f2065]" />
                   </div>
                   <div>
                     <p className="text-xs text-[#555555] mb-0.5">{label}</p>
                     {href ? (
-                      <a href={href} className="text-[#1a1a1a] font-medium hover:text-[#6b2d8b] transition-colors text-sm">{value}</a>
+                      <a href={href} className="text-[#464646] font-medium hover:text-[#5f2065] transition-colors text-sm">{value}</a>
                     ) : (
-                      <p className="text-[#1a1a1a] font-medium text-sm">{value}</p>
+                      <p className="text-[#464646] font-medium text-sm">{value}</p>
                     )}
                   </div>
                 </div>

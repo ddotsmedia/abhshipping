@@ -15,8 +15,8 @@ export default function ServicesPage() {
       <Header />
       <main className="bg-[#ffffff] pt-24">
         <div className="max-w-7xl mx-auto px-6 lg:px-8 py-12 text-center">
-          <p className="text-sm font-semibold text-[#6b2d8b] uppercase tracking-widest mb-3">What We Do</p>
-          <h1 className="font-display text-5xl font-extrabold text-[#1a1a1a]">Our Services</h1>
+          <p className="text-sm font-semibold text-[#5f2065] uppercase tracking-widest mb-3">What We Do</p>
+          <h1 className="font-display text-5xl font-extrabold text-[#464646]">Our Services</h1>
           <p className="mt-4 text-[#555555] max-w-xl mx-auto">End-to-end freight solutions for businesses of every size, to every corner of the world.</p>
         </div>
         <ServicesSection />

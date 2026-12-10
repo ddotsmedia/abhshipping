@@ -69,9 +69,9 @@ export default function CareersPage() {
         {/* Hero */}
         <section className="bg-[#ffffff] py-20 px-6 lg:px-8">
           <div className="max-w-7xl mx-auto">
-            <p className="text-[#6b2d8b] font-semibold text-sm uppercase tracking-widest mb-4">Careers</p>
-            <h1 className="font-display font-black text-4xl lg:text-6xl text-[#1a1a1a] leading-tight mb-6 max-w-3xl">
-              Build the Future of <span className="text-[#6b2d8b]">Global Logistics</span>
+            <p className="text-[#5f2065] font-semibold text-sm uppercase tracking-widest mb-4">Careers</p>
+            <h1 className="font-display font-black text-4xl lg:text-6xl text-[#464646] leading-tight mb-6 max-w-3xl">
+              Build the Future of <span className="text-[#5f2065]">Global Logistics</span>
             </h1>
             <p className="text-[#555555] text-lg max-w-2xl leading-relaxed">
               Join a team that keeps the world's supply chains moving. We're growing fast and looking for logistics professionals who bring energy, expertise, and ambition.
@@ -82,16 +82,16 @@ export default function CareersPage() {
         {/* Why join us */}
         <section className="py-20 px-6 lg:px-8 bg-[#ffffff]">
           <div className="max-w-7xl mx-auto">
-            <h2 className="font-display font-bold text-2xl text-[#1a1a1a] mb-10">Why ABH Shipping?</h2>
+            <h2 className="font-display font-bold text-2xl text-[#464646] mb-10">Why ABH Shipping?</h2>
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
               {values.map((v) => {
                 const Icon = v.icon
                 return (
-                  <div key={v.title} className="p-6 rounded-2xl bg-[#f5f5f7] border border-[#e0e0e6]">
-                    <div className="w-10 h-10 rounded-xl bg-[#5cb85c]/10 flex items-center justify-center mb-4">
-                      <Icon className="w-5 h-5 text-[#6b2d8b]" />
+                  <div key={v.title} className="p-6 rounded-2xl bg-[#f4f1f5] border border-[#e6dfe8]">
+                    <div className="w-10 h-10 rounded-xl bg-[#7ab91f]/10 flex items-center justify-center mb-4">
+                      <Icon className="w-5 h-5 text-[#5f2065]" />
                     </div>
-                    <h3 className="font-display font-bold text-[#1a1a1a] mb-2">{v.title}</h3>
+                    <h3 className="font-display font-bold text-[#464646] mb-2">{v.title}</h3>
                     <p className="text-sm text-[#555555] leading-relaxed">{v.desc}</p>
                   </div>
                 )
@@ -101,20 +101,20 @@ export default function CareersPage() {
         </section>
 
         {/* Open roles */}
-        <section className="py-20 px-6 lg:px-8 bg-[#f8f4fc]">
+        <section className="py-20 px-6 lg:px-8 bg-[#f4f1f5]">
           <div className="max-w-7xl mx-auto">
-            <h2 className="font-display font-bold text-2xl text-[#1a1a1a] mb-10">Open Positions</h2>
+            <h2 className="font-display font-bold text-2xl text-[#464646] mb-10">Open Positions</h2>
             <div className="space-y-4">
               {openings.map((job) => (
-                <div key={job.title} className="p-6 rounded-2xl bg-[#f5f5f7] border border-[#e0e0e6] hover:border-[#6b2d8b]/40 transition-colors group">
+                <div key={job.title} className="p-6 rounded-2xl bg-[#f4f1f5] border border-[#e6dfe8] hover:border-[#5f2065]/40 transition-colors group">
                   <div className="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-4">
                     <div className="flex-1">
                       <div className="flex flex-wrap items-center gap-2 mb-2">
-                        <span className="text-xs font-semibold text-[#6b2d8b] bg-[#5cb85c]/10 px-2.5 py-1 rounded-full">
+                        <span className="text-xs font-semibold text-[#5f2065] bg-[#7ab91f]/10 px-2.5 py-1 rounded-full">
                           {job.department}
                         </span>
                       </div>
-                      <h3 className="font-display font-bold text-lg text-[#1a1a1a] mb-2 group-hover:text-[#6b2d8b] transition-colors">
+                      <h3 className="font-display font-bold text-lg text-[#464646] mb-2 group-hover:text-[#5f2065] transition-colors">
                         {job.title}
                       </h3>
                       <p className="text-sm text-[#555555] leading-relaxed mb-3">{job.desc}</p>
@@ -125,7 +125,7 @@ export default function CareersPage() {
                     </div>
                     <Link
                       href="/contact"
-                      className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-[#5cb85c] text-[#ffffff] font-semibold text-sm hover:bg-[#4cae4c] transition-colors whitespace-nowrap self-start"
+                      className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-[#7ab91f] text-[#ffffff] font-semibold text-sm hover:bg-[#6aa31a] transition-colors whitespace-nowrap self-start"
                     >
                       Apply Now <ArrowRight className="w-4 h-4" />
                     </Link>
@@ -134,12 +134,12 @@ export default function CareersPage() {
               ))}
             </div>
 
-            <div className="mt-12 p-8 rounded-2xl bg-[#f5f5f7] border border-[#e0e0e6] text-center">
-              <h3 className="font-display font-bold text-xl text-[#1a1a1a] mb-3">Don't see the right role?</h3>
+            <div className="mt-12 p-8 rounded-2xl bg-[#f4f1f5] border border-[#e6dfe8] text-center">
+              <h3 className="font-display font-bold text-xl text-[#464646] mb-3">Don't see the right role?</h3>
               <p className="text-[#555555] mb-6">Send us your CV and we'll keep you in mind for future openings that match your profile.</p>
               <Link
                 href="/contact"
-                className="inline-flex items-center gap-2 px-6 py-3 rounded-xl border border-[#6b2d8b] text-[#6b2d8b] font-semibold text-sm hover:bg-[#5cb85c]/10 transition-colors"
+                className="inline-flex items-center gap-2 px-6 py-3 rounded-xl border border-[#5f2065] text-[#5f2065] font-semibold text-sm hover:bg-[#7ab91f]/10 transition-colors"
               >
                 Send Your CV <ArrowRight className="w-4 h-4" />
               </Link>

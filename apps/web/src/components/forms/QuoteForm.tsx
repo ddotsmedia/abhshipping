@@ -24,8 +24,8 @@ type FormData = z.infer<typeof schema>
 function Field({ label, error, children, required }: { label: string; error?: string; children: React.ReactNode; required?: boolean }) {
   return (
     <div>
-      <label className="block text-sm font-medium text-[#1a1a1a] mb-1.5">
-        {label}{required && <span className="text-[#6b2d8b] ml-0.5">*</span>}
+      <label className="block text-sm font-medium text-[#464646] mb-1.5">
+        {label}{required && <span className="text-[#5f2065] ml-0.5">*</span>}
       </label>
       {children}
       {error && <p className="mt-1 text-xs text-[#ff5c5c]">{error}</p>}
@@ -34,8 +34,8 @@ function Field({ label, error, children, required }: { label: string; error?: st
 }
 
 const inputCls = (err?: string) => cn(
-  'w-full px-4 py-3 rounded-xl bg-[#f5f5f7] border text-[#1a1a1a] placeholder:text-[#555555] text-sm focus:outline-none transition-colors',
-  err ? 'border-[#ff5c5c] focus:border-[#ff5c5c]' : 'border-[#e0e0e6] focus:border-[#6b2d8b]'
+  'w-full px-4 py-3 rounded-xl bg-[#f4f1f5] border text-[#464646] placeholder:text-[#555555] text-sm focus:outline-none transition-colors',
+  err ? 'border-[#ff5c5c] focus:border-[#ff5c5c]' : 'border-[#e6dfe8] focus:border-[#5f2065]'
 )
 
 export function QuoteForm() {
@@ -52,11 +52,11 @@ export function QuoteForm() {
 
   if (mutation.isSuccess) {
     return (
-      <div className="rounded-2xl bg-[#f5f5f7] border border-[#3ddc84]/30 p-10 text-center">
+      <div className="rounded-2xl bg-[#f4f1f5] border border-[#3ddc84]/30 p-10 text-center">
         <CheckCircle2 className="w-14 h-14 text-[#3ddc84] mx-auto mb-4" />
-        <h2 className="font-display text-2xl font-bold text-[#1a1a1a] mb-2">Quote Request Sent!</h2>
+        <h2 className="font-display text-2xl font-bold text-[#464646] mb-2">Quote Request Sent!</h2>
         <p className="text-[#555555]">Our team will respond within 2 business hours with a competitive quote.</p>
-        <button onClick={() => mutation.reset()} className="mt-6 px-6 py-3 rounded-xl border border-[#e0e0e6] text-[#1a1a1a] text-sm hover:border-[#6b2d8b] hover:text-[#6b2d8b] transition-colors">
+        <button onClick={() => mutation.reset()} className="mt-6 px-6 py-3 rounded-xl border border-[#e6dfe8] text-[#464646] text-sm hover:border-[#5f2065] hover:text-[#5f2065] transition-colors">
           Submit another
         </button>
       </div>
@@ -64,7 +64,7 @@ export function QuoteForm() {
   }
 
   return (
-    <form onSubmit={handleSubmit(onSubmit)} className="rounded-2xl bg-[#f5f5f7] border border-[#e0e0e6] p-7 space-y-5">
+    <form onSubmit={handleSubmit(onSubmit)} className="rounded-2xl bg-[#f4f1f5] border border-[#e6dfe8] p-7 space-y-5">
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
         <Field label="Full Name" error={errors.name?.message} required>
           <input {...register('name')} placeholder="John Smith" className={inputCls(errors.name?.message)} />
@@ -119,7 +119,7 @@ export function QuoteForm() {
       <button
         type="submit"
         disabled={mutation.isPending}
-        className="w-full py-4 rounded-xl bg-[#5cb85c] text-[#ffffff] font-bold hover:bg-[#4cae4c] disabled:opacity-60 transition-colors"
+        className="w-full py-4 rounded-xl bg-[#7ab91f] text-[#ffffff] font-bold hover:bg-[#6aa31a] disabled:opacity-60 transition-colors"
       >
         {mutation.isPending ? 'Sending…' : 'Request Quote'}
       </button>

@@ -76,26 +76,26 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
       <main className="bg-[#ffffff]">
         <section className="pt-32 pb-20 px-6 lg:px-8 max-w-5xl mx-auto">
           <div className="inline-flex items-center gap-2 text-sm text-[#555555] mb-6">
-            <Link href="/services" className="hover:text-[#6b2d8b] transition-colors">Services</Link>
+            <Link href="/services" className="hover:text-[#5f2065] transition-colors">Services</Link>
             <span>/</span>
-            <span className="text-[#1a1a1a]">{s.title}</span>
+            <span className="text-[#464646]">{s.title}</span>
           </div>
           <div className="grid lg:grid-cols-2 gap-14 items-center">
             <div>
-              <div className="w-14 h-14 rounded-2xl bg-[#5cb85c]/10 flex items-center justify-center mb-6">
-                <Icon className="w-7 h-7 text-[#6b2d8b]" />
+              <div className="w-14 h-14 rounded-2xl bg-[#7ab91f]/10 flex items-center justify-center mb-6">
+                <Icon className="w-7 h-7 text-[#5f2065]" />
               </div>
-              <h1 className="font-display text-4xl lg:text-5xl font-extrabold text-[#1a1a1a] mb-5">{s.headline}</h1>
+              <h1 className="font-display text-4xl lg:text-5xl font-extrabold text-[#464646] mb-5">{s.headline}</h1>
               <p className="text-[#555555] leading-relaxed mb-8">{s.description}</p>
-              <Link href="/quote" className="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-[#5cb85c] text-[#ffffff] font-semibold hover:bg-[#4cae4c] transition-colors">
+              <Link href="/quote" className="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-[#7ab91f] text-[#ffffff] font-semibold hover:bg-[#6aa31a] transition-colors">
                 Get a Quote
               </Link>
             </div>
-            <div className="rounded-2xl bg-[#f5f5f7] border border-[#e0e0e6] p-7">
-              <h2 className="font-display font-bold text-[#1a1a1a] mb-5">What's Included</h2>
+            <div className="rounded-2xl bg-[#f4f1f5] border border-[#e6dfe8] p-7">
+              <h2 className="font-display font-bold text-[#464646] mb-5">What's Included</h2>
               <ul className="space-y-3">
                 {s.features.map(f => (
-                  <li key={f} className="flex items-center gap-3 text-sm text-[#1a1a1a]">
+                  <li key={f} className="flex items-center gap-3 text-sm text-[#464646]">
                     <CheckCircle2 className="w-4 h-4 text-[#3ddc84] shrink-0" />
                     {f}
                   </li>

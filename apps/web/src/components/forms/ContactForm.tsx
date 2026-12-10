@@ -17,8 +17,8 @@ const schema = z.object({
 type FormData = z.infer<typeof schema>
 
 const inp = (err?: string) => cn(
-  'w-full px-4 py-3 rounded-xl bg-[#ebebef] border text-[#1a1a1a] placeholder:text-[#555555] text-sm focus:outline-none transition-colors',
-  err ? 'border-[#ff5c5c]' : 'border-[#e0e0e6] focus:border-[#6b2d8b]'
+  'w-full px-4 py-3 rounded-xl bg-[#ece6ee] border text-[#464646] placeholder:text-[#555555] text-sm focus:outline-none transition-colors',
+  err ? 'border-[#ff5c5c]' : 'border-[#e6dfe8] focus:border-[#5f2065]'
 )
 
 export function ContactForm() {
@@ -26,16 +26,16 @@ export function ContactForm() {
   const mutation = trpc.contact.submit.useMutation()
 
   if (mutation.isSuccess) return (
-    <div className="rounded-2xl bg-[#f5f5f7] border border-[#3ddc84]/30 p-10 text-center">
+    <div className="rounded-2xl bg-[#f4f1f5] border border-[#3ddc84]/30 p-10 text-center">
       <CheckCircle2 className="w-12 h-12 text-[#3ddc84] mx-auto mb-4" />
-      <h2 className="font-display text-xl font-bold text-[#1a1a1a] mb-2">Message Sent!</h2>
+      <h2 className="font-display text-xl font-bold text-[#464646] mb-2">Message Sent!</h2>
       <p className="text-[#555555] text-sm">We'll get back to you within one business day.</p>
-      <button onClick={() => mutation.reset()} className="mt-5 text-sm text-[#6b2d8b] hover:underline">Send another</button>
+      <button onClick={() => mutation.reset()} className="mt-5 text-sm text-[#5f2065] hover:underline">Send another</button>
     </div>
   )
 
   return (
-    <form onSubmit={handleSubmit(d => mutation.mutateAsync(d).then(() => reset()))} className="rounded-2xl bg-[#f5f5f7] border border-[#e0e0e6] p-7 space-y-4">
+    <form onSubmit={handleSubmit(d => mutation.mutateAsync(d).then(() => reset()))} className="rounded-2xl bg-[#f4f1f5] border border-[#e6dfe8] p-7 space-y-4">
       <div className="grid sm:grid-cols-2 gap-4">
         <div>
           <input {...register('name')} placeholder="Full Name *" className={inp(errors.name?.message)} />
@@ -56,7 +56,7 @@ export function ContactForm() {
         {errors.message && <p className="mt-1 text-xs text-[#ff5c5c]">{errors.message.message}</p>}
       </div>
       {mutation.isError && <p className="text-xs text-[#ff5c5c]">Failed to send. Please try again.</p>}
-      <button type="submit" disabled={mutation.isPending} className="w-full py-3.5 rounded-xl bg-[#5cb85c] text-[#ffffff] font-bold hover:bg-[#4cae4c] disabled:opacity-60 transition-colors">
+      <button type="submit" disabled={mutation.isPending} className="w-full py-3.5 rounded-xl bg-[#7ab91f] text-[#ffffff] font-bold hover:bg-[#6aa31a] disabled:opacity-60 transition-colors">
         {mutation.isPending ? 'Sending…' : 'Send Message'}
       </button>
     </form>

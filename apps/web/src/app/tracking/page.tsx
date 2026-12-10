@@ -20,11 +20,11 @@ export default function TrackingPage({
       <main className="min-h-screen bg-[#ffffff] pt-24 pb-20">
         <div className="max-w-3xl mx-auto px-6 lg:px-8">
           <div className="text-center mb-12">
-            <p className="text-sm font-semibold text-[#6b2d8b] uppercase tracking-widest mb-3">Real-Time Tracking</p>
-            <h1 className="font-display text-4xl lg:text-5xl font-extrabold text-[#1a1a1a]">Track Your Shipment</h1>
+            <p className="text-sm font-semibold text-[#5f2065] uppercase tracking-widest mb-3">Real-Time Tracking</p>
+            <h1 className="font-display text-4xl lg:text-5xl font-extrabold text-[#464646]">Track Your Shipment</h1>
             <p className="mt-4 text-[#555555]">Enter your tracking number to get live status and delivery updates.</p>
           </div>
-          <Suspense fallback={<div className="h-40 rounded-xl bg-[#f5f5f7] animate-pulse" />}>
+          <Suspense fallback={<div className="h-40 rounded-xl bg-[#f4f1f5] animate-pulse" />}>
             <TrackingForm searchParams={searchParams} />
           </Suspense>
         </div>
