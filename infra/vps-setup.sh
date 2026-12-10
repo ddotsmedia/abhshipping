@@ -14,7 +14,7 @@ docker ps --format '{{.Ports}}' | grep -q ":${PORT}->" && { echo "ABORT port $PO
 nginx -t
 
 mkdir -p "$APP_DIR"
-cp "$SRC/../docker-compose.yml" "$APP_DIR/docker-compose.yml"
+[ "$(realpath "$SRC/../docker-compose.yml")" = "$(realpath "$APP_DIR/docker-compose.yml")" ] || cp "$SRC/../docker-compose.yml" "$APP_DIR/docker-compose.yml"
 
 if [ ! -f "$APP_DIR/.env" ]; then
   umask 077
@@ -31,7 +31,6 @@ fi
 
 CONF=/etc/nginx/sites-available/abh-${DOMAIN}
 [ -e "$CONF" ] && { echo "ABORT vhost exists: $CONF"; exit 1; }
-TPL="$SRC/nginx/abhshipping-staging.conf"; [ "$DOMAIN" = "abhshipping.com" ] && TPL="$SRC/nginx/abhshipping.conf"
-sed -e "s/__WEB_PORT__/${PORT}/g" "$TPL" > "$CONF"
+sed -e "s/__WEB_PORT__/${PORT}/g" -e "s/__DOMAIN__/${DOMAIN}/g" "$SRC/nginx/site.conf.tpl" > "$CONF"
 echo "vhost written: $CONF (not enabled yet; HTTPS block needs the cert first)"
-echo "NEXT (Claude Code): certbot certonly --webroot or --nginx for ${DOMAIN}; ln -s into sites-enabled; nginx -t; ONLY if ok: systemctl reload nginx"
+echo "NEXT (Claude Code): certbot certonly --webroot -d ${DOMAIN} -d www.${DOMAIN}; ln -s into sites-enabled; nginx -t; ONLY if ok: systemctl reload nginx"

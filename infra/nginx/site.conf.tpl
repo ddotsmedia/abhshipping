@@ -1,17 +1,26 @@
+# abhshipping vhost template. Placeholders: __DOMAIN__ (e.g. abh.best), __WEB_PORT__ (e.g. 3301)
 server {
     listen 80;
-    server_name abhshipping.com www.abhshipping.com;
-    return 301 https://$host$request_uri;
+    server_name __DOMAIN__ www.__DOMAIN__;
+    location /.well-known/acme-challenge/ { root /var/www/html; }
+    location / { return 301 https://__DOMAIN__$request_uri; }
 }
 
 server {
-    listen 443 ssl http2;
-    server_name abhshipping.com www.abhshipping.com;
+    listen 443 ssl;
+    server_name www.__DOMAIN__;
+    ssl_certificate     /etc/letsencrypt/live/__DOMAIN__/fullchain.pem;
+    ssl_certificate_key /etc/letsencrypt/live/__DOMAIN__/privkey.pem;
+    return 301 https://__DOMAIN__$request_uri;
+}
 
-    ssl_certificate     /etc/letsencrypt/live/abhshipping.com/fullchain.pem;
-    ssl_certificate_key /etc/letsencrypt/live/abhshipping.com/privkey.pem;
+server {
+    listen 443 ssl;
+    server_name __DOMAIN__;
+
+    ssl_certificate     /etc/letsencrypt/live/__DOMAIN__/fullchain.pem;
+    ssl_certificate_key /etc/letsencrypt/live/__DOMAIN__/privkey.pem;
     ssl_protocols       TLSv1.2 TLSv1.3;
-    ssl_ciphers         HIGH:!aNULL:!MD5;
 
     gzip on;
     gzip_types text/plain text/css application/json application/javascript text/xml application/xml;
@@ -28,7 +37,6 @@ server {
         proxy_cache_bypass $http_upgrade;
     }
 
-    # Static assets — long cache
     location /_next/static/ {
         proxy_pass http://127.0.0.1:__WEB_PORT__;
         add_header Cache-Control "public, max-age=31536000, immutable";

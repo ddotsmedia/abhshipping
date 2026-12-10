@@ -6,6 +6,7 @@ services:
     container_name: abh-db
     restart: unless-stopped
     mem_limit: 192m
+    cpus: 0.5
     environment:
       POSTGRES_USER: postgres
       POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?set POSTGRES_PASSWORD in .env}
@@ -27,6 +28,7 @@ services:
     container_name: abh-web
     restart: unless-stopped
     mem_limit: 384m
+    cpus: 0.75
     depends_on:
       postgres:
         condition: service_healthy
