@@ -1,6 +1,6 @@
 import type { MetadataRoute } from 'next'
 
-const BASE = process.env.NEXT_PUBLIC_APP_URL ?? 'https://abhshipping.com'
+const BASE = process.env.NEXT_PUBLIC_APP_URL ?? 'https://abh.best'
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const services = ['air-freight', 'sea-freight', 'land-transport', 'customs', 'warehousing', 'project-cargo']

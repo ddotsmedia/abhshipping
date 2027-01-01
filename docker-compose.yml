@@ -6,6 +6,7 @@ services:
     container_name: abh-db
     restart: unless-stopped
     mem_limit: 192m
+    cpus: 0.5
     environment:
       POSTGRES_USER: postgres
       POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?set POSTGRES_PASSWORD in .env}
@@ -27,12 +28,14 @@ services:
     container_name: abh-web
     restart: unless-stopped
     mem_limit: 384m
+    cpus: 0.75
     depends_on:
       postgres:
         condition: service_healthy
     environment:
       DATABASE_URL: postgresql://postgres:${POSTGRES_PASSWORD}@postgres:5432/abhshipping
       AUTH_SECRET: ${AUTH_SECRET:?set AUTH_SECRET in .env}
+      DASHBOARD_PASSWORD: ${DASHBOARD_PASSWORD:-}
       AUTH_URL: ${AUTH_URL:-http://localhost:3000}
       NEXT_PUBLIC_APP_URL: ${AUTH_URL:-http://localhost:3000}
       RESEND_API_KEY: ${RESEND_API_KEY:-}

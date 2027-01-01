@@ -63,3 +63,28 @@ enum QuoteStatus {
   ACCEPTED
   REJECTED
 }
+
+model Shipment {
+  id          String       @id @default(cuid())
+  reference   String       @unique
+  mode        ShipmentMode
+  region      String
+  origin      String
+  destination String
+  cost        Float
+  shippedAt   DateTime
+  promisedAt  DateTime
+  deliveredAt DateTime?
+  createdAt   DateTime     @default(now())
+
+  @@index([shippedAt])
+  @@index([mode])
+  @@index([region])
+}
+
+enum ShipmentMode {
+  ROAD
+  SEA
+  AIR
+  RAIL
+}
